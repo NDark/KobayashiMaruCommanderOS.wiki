@@ -8,3 +8,5 @@ Kobayashi Maru Commander Open Source Project Wiki
 1. project home: https://github.com/NDark/KobayashiMaruCommanderOS
 1. Git clone: https://github.com/NDark/KobayashiMaruCommanderOS.git
 1. wiki: https://github.com/NDark/KobayashiMaruCommanderOS/wiki
+
+[概念與討論](概念與討論)
