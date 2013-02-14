@@ -26,6 +26,17 @@ h1. 如何閱讀
 
 h1. 準備工作清單
 
+# 第九關的結束黑洞時的攝影機對準到不正確的地方 (reported)
+# 第九關有出現突然停住現象 (reported)
+# 有機會在場景邊緣被推到外面卡住 (reported)
+# 檢察 AI_FireToTarget6 的閃避能力 (reported)
+# 整合 SelectShipSceneGenerator 與 LevelGenerator (reported)
+# 重新整理 LevelGenerator (reported)
+# 第六關是否要讓友軍與敵軍互換 (reported)
+# 製作玩家參數清除器 (reported)
+# 製作時間調整的介面 (reported)
+# 注意敵人是否為零的判斷是否需要因為SideName而修正 (reported)
+
 h1. [[概念與討論]]
 
 [[緣起與作者的話]]
