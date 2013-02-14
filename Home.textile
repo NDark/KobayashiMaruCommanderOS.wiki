@@ -11,5 +11,16 @@ h2. 重要連結
 ## Git clone: https://github.com/NDark/KobayashiMaruCommanderOS.git
 ## wiki: https://github.com/NDark/KobayashiMaruCommanderOS/wiki
 
+h2. 如何閱讀
+
+# 如果你是小林丸指揮官的開發者，請參考 
+## 本頁面的 準備工作清單 
+## 本頁面的 未來工作備註或需討論事項
+## [[概念與討論]]
+# 如果你想要知道小林丸指揮官的各項運作，請參考
+## [[設計與內容]]
+## [[功能清單]]
+# 如果你想查閱小林丸指揮官各版本的釋出，請參考
+## [[版本與更新]]
 
 h1. [[概念與討論]]
