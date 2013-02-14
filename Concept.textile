@@ -10,23 +10,6 @@ h2. 說明
 
 h2. [[緣起與作者的話]]
 
-不上傳
-<pre>
-h2. Open Source(開源)
-
-# 小林丸指揮官的開源版本稱為小林丸指揮官OS，Branch的標籤為KobayashiMaruCommander_v1OS
-# 小林丸指揮官OS的開源指得是開放原始碼(Source code)，以及Unity專案的部份。
-# 由於小林丸指揮官使用了若干的網路素材，因此小林丸指揮官OS無法散布該些素材。小林丸指揮官OS的素材都經過簡化處理，可聲稱合理使用。
-# 若有版權問題，此方法可問題停止在小林丸指揮官，並從我這裡立即將小林丸指揮官下架，避免小林丸指揮官OS受到波及。
-# 如果在小林丸指揮官或小林丸指揮官OS的開發中獲得各項沒有版權問題的素材，那麼該些素材當然可以散佈出去。讓全部的版本共享，目前的資源清單請參考[[資源取得的來源]]頁面。
-# 如果有願意貢獻小林丸指揮官OS的開發者，請以Branch的方式進行。例如
-## 我想做一個小林丸指揮官的非Unity的版本，由於完全無法與原本的小林丸指揮官OS整合，所以請開新Branch : KobayashiMaruCommander_XY = 
-## 我想做一個小林丸指揮官使用Unity的ios或其他版本，可從OS的適當版本（如 OS v1.0）Branch出去 : KobayashiMaruCommander_v1OS_ios
-## 我想要把小林丸指揮官改成另一種樣貌，請使用自己的專案名稱，Branch出去 : SpawnCommander
-## 我想要接手小林丸指揮官的主要版本開發，請與我討論後，開Branch進行開發 : KobayashiMaruCommander_v1OS_Dev
-# 在非開源的部分我若有繼續釋出，就是會以Kobayashi Maru Commander來釋出，時機成熟也會上傳到KobayashiMaruCommander_v1OS_Dev，或是直接發佈為KobayashiMaruCommander_v2OS
-</pre>
-
 h2. 設計概念與討論
 
 # [[StarTrekShipCommander設計草稿]]
