@@ -11,7 +11,5 @@ h2. 重要連結
 ## Git clone: https://github.com/NDark/KobayashiMaruCommanderOS.git
 ## wiki: https://github.com/NDark/KobayashiMaruCommanderOS/wiki
 
-{{toc}}
-
 
 h1. [[概念與討論]]
