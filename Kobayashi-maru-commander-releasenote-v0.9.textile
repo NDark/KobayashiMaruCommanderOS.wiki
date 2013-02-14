@@ -1,4 +1,4 @@
-[[開發日誌|DevelpmentLog]]
+[[開發日誌|DevelopmentLog]]
 
 {{toc}}
 
