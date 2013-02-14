@@ -1,8 +1,9 @@
-Kobayashi Maru Commander Open Source Project Wiki
-
 {{toc}}
 
-h2. 重要連結
+h1. Kobayashi Maru Commander Open Source Project Wiki
+
+
+h1. 重要連結
 
 # KobayashiMaruCommander 目前釋出版本 http://kobayashi.gadgetapp.net/
 # KobayashiMaruCommander 1.0測試版本 http://kobayashi.gadgetapp.net/KobayashiMaruCommander_v1_0alpha.html
@@ -11,7 +12,7 @@ h2. 重要連結
 ## Git clone: https://github.com/NDark/KobayashiMaruCommanderOS.git
 ## wiki: https://github.com/NDark/KobayashiMaruCommanderOS/wiki
 
-h2. 如何閱讀
+h1. 如何閱讀
 
 # 如果你是小林丸指揮官的開發者，請參考 
 ## 本頁面的 準備工作清單 
@@ -23,9 +24,10 @@ h2. 如何閱讀
 # 如果你想查閱小林丸指揮官各版本的釋出，請參考
 ## [[版本與更新]]
 
-h1. 準備工作清單
 
 h1. [[概念與討論]]
+
+[[緣起與作者的話]]
 
 h1. [[參考資料]]
 
@@ -54,6 +56,7 @@ h1. 已完成工作紀錄
 [[開發日誌]]
 
 最近已經完成（未整理）的工作紀錄
+
 
 h1. 未來工作備註或需討論事項
 
