@@ -1,0 +1,25 @@
+[[開發日誌|DevelopmentLog]]
+
+h1. Kobayashi Maru Commander 小林丸指揮官 v0.1.0 開發者的話
+
+# 如release note內所記錄，第一版的開發時間是約62小時。估計方式是平日約2小時，假日約6小時。每次修改的細節記在 "更新內容" 中。
+# 在遊戲設計版特別請版友注意工時的部份，也就是說假如不是業餘，而是全力投入。那麼在八個工作天，應該可以完成與這樣簡陋的作品相當的東西。給各位參考參考。
+# 其中 "整理攻擊受傷的流程文件" 此項目是純粹的文件整理，也是比較有系統化的部份。相較起來其他的部分都是先開發原型，未來再來看要不要重構。
+# 關卡的讀入部分目前是使用xml檔案把隕石的部分讀進來。
+# 單位的血量與敵人的速度，除了主角之外也是透過xml檔案來設定。
+# 我是第一次真正用Unity開發，之前的Unity實驗都是非常小的測試專案（最大的是孔明棋）
+# 使用的版本是Unity Free。
+# 單位都是平面。僅有傷害特效是使用Unity粒子系統包。
+# 音效用了三個，包含發射光炮，敵人來襲，以及背景音樂。
+
+h1. Kobayashi Maru Commander 小林丸指揮官 v0.1.0 from/for Developers
+
+# As we mentioned at release note, the developing time of the first version is 62 hours. Estimation way is work day 2 hrs, and weekend day 6 hrs. Each modification detail will be logged at main update.
+# That is, If developing it in full time. We should able to complete this version in 8 work days.
+# Those work hours include documentation writing, the system/module with re-factor. The other system/modules are prototype.
+# The level files are read in XML file, like the objects of meteor.
+# The hp and speed parameter is also set in XML file.
+# This project is the first time I use Unity, before this, I use Unity only in small test projects.
+# The version of Unity I used, is Unity Free.
+# All units are in the form of plane, only damage effect is particle in package of Unity.
+# I use 3 audio assets, fire phaser, red alert, and background music.
