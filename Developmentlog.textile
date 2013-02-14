@@ -47,7 +47,7 @@ h2. Kobayashi Maru Commander 小林丸指揮官 v0.9.0
 # 開發日誌: [[KobayashiMaruCommander 小林丸指揮官 v0.9 開發日誌|KobayashiMaruCommander DevelopmentLog v0.9]]
 # 開發者的話: [[KobayashiMaruCommander 小林丸指揮官 v0.9 開發者的話|KobayashiMaruCommander FromForDeveloper v0.9]]
 # [[KobayashiMaruCommander 小林丸指揮官 v0.9 Alpha版回饋意見|KobayashiMaruCommander AlphaOpinion v0.9]]
-# [[KobayashiMaruCommander 小林丸指揮官 v0.9 回饋意見]]
+# [[KobayashiMaruCommander 小林丸指揮官 v0.9 回饋意見|KobayashiMaruCommander Opinion v0.9]]
 
 h2. Kobayashi Maru Commander 小林丸指揮官 v1.0
 
