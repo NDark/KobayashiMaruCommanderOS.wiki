@@ -1,4 +1,4 @@
-{toc}
+[[版本與更新|VersionandUpdate]]
 
 h1. 發布注意事項
 
