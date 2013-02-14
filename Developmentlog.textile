@@ -11,7 +11,7 @@ h2. Kobayashi Maru Commander 小林丸指揮官 v0.1.0
 # 20120914開始至20121006 共62小時
 # 釋出說明: [[KobayashiMaruCommander 小林丸指揮官 v0.1.0|KobayashiMaruCommander-ReleaseNote-v0.1.0]]
 # 開發日誌: [[KobayashiMaruCommander 小林丸指揮官 v0.1.0 開發日誌|KobayashiMaruCommander DevelopmentLog v0.1.0]]
-# 開發者的話: [[KobayashiMaruCommander 小林丸指揮官 v0.1.0 開發者的話]]
+# 開發者的話: [[KobayashiMaruCommander 小林丸指揮官 v0.1.0 開發者的話|KobayashiMaruCommander FromForDeveloper v0.1.0]]
 
 h2. Kobayashi Maru Commander 小林丸指揮官 v0.2.0
 
