@@ -1,0 +1,40 @@
+h1. 發布注意事項
+
+# 修改版號文件
+# 切換為pc版資源讀取方式
+# 製作PC版
+# export data
+資料夾配製成以下模式
+## 執行檔
+## Common/Data
+## English/Data
+## TraditionalChinese/Data
+# 附上 簡易readme
+# 測試是否正常
+# 製作ScreenShot
+# 發布 facebook screen shot
+# 壓縮pc版並上傳google doc 上傳svn
+# 切換為web版資源讀取方式
+# 製作Web版
+# 修改html
+# 上傳web版檔案
+# 測試web版是否正常
+# 壓縮web版留存上傳svn
+# 製作 release note
+## screen shot連結
+## 遊戲連結
+# 上傳 release note 到 google doc
+# 製作 release note 的文件檔 並上傳svn
+# 發布 facebook 
+## 如何遊玩方式
+## release note及main update
+# 發布給重要人士
+## Ricky Madman http://www.madshipyard.com/ships.htm
+## Bernd Schneider http://www.ex-astris-scientia.org
+# 發布 ptt 
+## release note for ASCII
+# 轉錄到gamedesign , StarTrek , Scifi_Drama , Little-Games
+# 發布 開發者的話
+## PTT
+## Facebook
+
