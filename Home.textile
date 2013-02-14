@@ -1,14 +1,15 @@
 Kobayashi Maru Commander Open Source Project Wiki
 
-# 重要連結
-1. KobayashiMaruCommander 目前釋出版本 http://kobayashi.gadgetapp.net/
-1. KobayashiMaruCommander 1.0測試版本 http://kobayashi.gadgetapp.net/KobayashiMaruCommander_v1_0alpha.html
+{{toc}}
 
-## Kobayashi Maru Commander Open Source Project: 
+h2. 重要連結
 
-1. project home: https://github.com/NDark/KobayashiMaruCommanderOS
-1. Git clone: https://github.com/NDark/KobayashiMaruCommanderOS.git
-1. wiki: https://github.com/NDark/KobayashiMaruCommanderOS/wiki
+# KobayashiMaruCommander 目前釋出版本 http://kobayashi.gadgetapp.net/
+# KobayashiMaruCommander 1.0測試版本 http://kobayashi.gadgetapp.net/KobayashiMaruCommander_v1_0alpha.html
+# Kobayashi Maru Commander Open Source Project: 
+## project home: https://github.com/NDark/KobayashiMaruCommanderOS
+## Git clone: https://github.com/NDark/KobayashiMaruCommanderOS.git
+## wiki: https://github.com/NDark/KobayashiMaruCommanderOS/wiki
 
 ## 如何閱讀
 
