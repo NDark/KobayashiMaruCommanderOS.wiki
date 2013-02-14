@@ -8,7 +8,7 @@ h2. 版號說明
 
 h2. [[發布注意事項|ReleaseSOP]]
 
-h1. [[開發日誌]]
+h1. [[開發日誌|DevelopmentLog]]
 
 [[KobayashiMaruCommander 小林丸指揮官 v0.1.0]]
 [[KobayashiMaruCommander 小林丸指揮官 v0.2.0]]
