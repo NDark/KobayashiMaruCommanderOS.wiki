@@ -37,7 +37,7 @@ h2. Kobayashi Maru Commander 小林丸指揮官 v0.6.0
 # 釋出說明: [[KobayashiMaruCommander 小林丸指揮官 v0.6.0|KobayashiMaruCommander ReleaseNote v0.6.0]]
 # ASCII版釋出說明: [[KobayashiMaruCommander 小林丸指揮官 v0.6.0 for ASCII|KobayashiMaruCommander ReleaseNoteASCII v0.6.0]]
 # 開發日誌: [[KobayashiMaruCommander 小林丸指揮官 v0.6.0 開發日誌|KobayashiMaruCommander DevelopmentLog v0.6.0]]
-# 開發者的話: [[KobayashiMaruCommander 小林丸指揮官 v0.6 開發者的話]]
+# 開發者的話: [[KobayashiMaruCommander 小林丸指揮官 v0.6 開發者的話|KobayashiMaruCommander FromForDeveloper v0.6]]
 
 h2. Kobayashi Maru Commander 小林丸指揮官 v0.9.0
 
