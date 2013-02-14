@@ -19,8 +19,8 @@ h1. 如何閱讀
 ## 本頁面的 未來工作備註或需討論事項
 ## [[概念與討論|Concept]]
 # 如果你想要知道小林丸指揮官的各項運作，請參考
-## [[設計與內容]]
-## [[功能清單]]
+## [[設計與內容|Design]]
+## [[功能清單|Script]]
 # 如果你想查閱小林丸指揮官各版本的釋出，請參考
 ## [[版本與更新|VersionAndUpdate]]
 
@@ -37,31 +37,31 @@ h1. 準備工作清單
 # 製作時間調整的介面 (reported)
 # 注意敵人是否為零的判斷是否需要因為SideName而修正 (reported)
 
-h1. [[概念與討論]]
+h1. [[概念與討論|Concept]]
 
-[[緣起與作者的話]]
+[[緣起與作者的話|Author]]
 
-h1. [[參考資料]]
+h1. [[參考資料|Reference]]
 
-h2. [[資源取得的來源]]
+h2. [[資源取得的來源|ResourceLog]]
 
-[[資源取得網站清單]]
+[[資源取得網站清單|ResourceLocation]]
 
 
 
-h1. [[設計與內容]]
+h1. [[設計與內容|Design]]
 
-h1. [[功能清單]]
+h1. [[功能清單|Script]]
 
-# [[主更新]]
-# [[功能清單GUI]]
-## [[Conversation System 對話系統]]
-# [[關卡讀檔]]
-# [[功能清單AI]]
-# [[單位的資料結構]]
-# [[主角控制]]
-# [[單位的描準系統]]
-# [[UsualEvent事件]]
+# [[主更新|MainUpdate]]
+# [[功能清單GUI|ScriptGUI]]
+## [[Conversation System 對話系統|ConversationSystem]]
+# [[關卡讀檔|LevelGenerator]]
+# [[功能清單AI|ScriptAI]]
+# [[單位的資料結構|UnitDataStruct]]
+# [[主角控制|MainCharacter]]
+# [[單位的描準系統|UnitSelectionSystem]]
+# [[UsualEvent事件|UsualEvent]]
 
 h1. 已完成工作紀錄
 
