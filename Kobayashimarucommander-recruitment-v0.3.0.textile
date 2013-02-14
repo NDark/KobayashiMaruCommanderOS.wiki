@@ -1,4 +1,4 @@
-[[開發日誌|Development]]
+[[開發日誌|DevelopmentLog]]
 
 h1. Kobayashi Maru Commander 小林丸指揮官 v0.3.0 開發人員募集中 ( Recruitment for developers. )
 
