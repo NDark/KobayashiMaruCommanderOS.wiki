@@ -1,0 +1,19 @@
+h1. 版本與更新
+
+h2. 版號說明
+
+釋出版號 : v(主版).(重要功能上線).(重建修臭蟲)
+軟體版號 : r(svn版號)
+日期 : yyyymmdd
+
+h2. [[發布注意事項]]
+
+h1. [[開發日誌]]
+
+[[KobayashiMaruCommander 小林丸指揮官 v0.1.0]]
+[[KobayashiMaruCommander 小林丸指揮官 v0.2.0]]
+[[KobayashiMaruCommander 小林丸指揮官 v0.3.0]]
+[[KobayashiMaruCommander 小林丸指揮官 v0.6.0]]
+[[Kobayashi Maru Commander 小林丸指揮官 v0.9]]
+[[Kobayashi Maru Commander 小林丸指揮官 v1.0]]
+
