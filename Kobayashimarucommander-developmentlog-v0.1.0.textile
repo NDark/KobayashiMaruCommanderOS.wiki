@@ -1,4 +1,4 @@
-[[開發日誌]]
+[[開發日誌|developmentlog]]
 
 h1. KobayashiMaruCommander 小林丸指揮官 v0.1.0 開發日誌
 
