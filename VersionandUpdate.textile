@@ -13,7 +13,7 @@ h1. [[開發日誌|DevelopmentLog]]
 [[KobayashiMaruCommander 小林丸指揮官 v0.1.0|KobayashiMaruCommander-ReleaseNote-v0.1.0]]
 [[KobayashiMaruCommander 小林丸指揮官 v0.2.0|KobayashiMaruCommander ReleaseNote v0.2.0]]
 [[KobayashiMaruCommander 小林丸指揮官 v0.3.0|KobayashiMaruCommander ReleaseNote v0.3.0]]
-[[KobayashiMaruCommander 小林丸指揮官 v0.6.0]]
+[[KobayashiMaruCommander 小林丸指揮官 v0.6.0|KobayashiMaruCommander ReleaseNote v0.6.0]]
 [[Kobayashi Maru Commander 小林丸指揮官 v0.9]]
 [[Kobayashi Maru Commander 小林丸指揮官 v1.0]]
 
