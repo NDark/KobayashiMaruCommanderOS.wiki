@@ -6,8 +6,8 @@ h2. 參考資料
 
 # 參考script : UnitData.cs
 # 關卡讀檔 LevelGenerator
-# [[部件]]
-# [[部件的狀態]]
+# [[部件|Component]]
+# [[部件的狀態|ComponentState]]
 
 h2. 基本類別
 
