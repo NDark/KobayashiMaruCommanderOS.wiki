@@ -427,7 +427,7 @@ h2. Unit
 
 h3. 單位的資料結構 : UnitData.cs
 
-[[單位的資料結構]]
+[[單位的資料結構|UnitData.cs]]
 
 h3. 主角控制 : MainCharacterController
 
