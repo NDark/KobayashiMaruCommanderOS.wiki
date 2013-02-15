@@ -25,7 +25,7 @@ h2. 說明
 
 h2. 參考資料
 
-# [[功能清單GUI]]
+# [[功能清單GUI|ScriptGUI]]
 # ConversationManager.cs
 # ConversationSet.cs
 # Conversation.cs
