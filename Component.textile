@@ -4,8 +4,8 @@
 
 h1. 部件
 
-# [[部件的參數]]
-# [[部件的狀態]]
-# [[部件的建構流程]]
-# [[牽引光束]]
-# [[脈衝引擎部件與速度的計算方式]]
+# [[部件的參數|ComponentStandardParameter]]
+# [[部件的狀態|ComponentState]]
+# [[部件的建構流程|ComponentCreation]]
+# [[牽引光束|TrackorBeam]]
+# [[脈衝引擎部件與速度的計算方式|ImpulseEngineAndUnitSpeed]]
