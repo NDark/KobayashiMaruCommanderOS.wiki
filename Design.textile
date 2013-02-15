@@ -173,7 +173,7 @@ h2. 主介面
 
 h2. ControlPanel
 
-[[ControlPanel的運作]]
+[[ControlPanel的運作|ControlPanelProcess]]
 
 h2. 場景介面
 
