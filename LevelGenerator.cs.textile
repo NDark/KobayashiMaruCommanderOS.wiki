@@ -2,7 +2,7 @@
 
 {{toc}}
 
-h1. 關卡讀檔 LevelGenerator
+h1. 關卡讀檔 LevelGenerator.cs
 
 h2. 說明
 
