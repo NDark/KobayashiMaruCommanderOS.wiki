@@ -53,7 +53,7 @@ h1. [[設計與內容|Design]]
 
 h1. [[功能清單|Script]]
 
-# [[主更新|MainUpdate]]
+# [[主更新|MainUpdate.cs]]
 # [[功能清單GUI|ScriptGUI]]
 ## [[Conversation System 對話系統|ConversationSystem]]
 # [[關卡讀檔|LevelGenerator.cs]]
