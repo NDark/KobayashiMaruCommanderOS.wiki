@@ -12,7 +12,7 @@ h2. [[緣起與作者的話|Author]]
 
 h2. 設計概念與討論
 
-# [[StarTrekShipCommander設計草稿]]
+# [[StarTrekShipCommander設計草稿|StarTrekShipCommanderDesignSketch]]
 # 思考 單位 部件 武器的樣本 
 ## 不同關卡 使用不同的 單位樣板 但是卻可以使用 相同的 prefab.
 因為他們差別在於部件的不同.
