@@ -99,7 +99,7 @@ GUI_Unit_Update 摧毀時一並摧毀
 ## find all Phaser_ 20121028  
 ## find one phaser is able to shoot 檢查部件狀態及填充狀態 20121028
 ## find one phaser is able to shoot the target 透過武器的角度來設定
-## fire Phaser_1 to target 請見 [[攻擊與被擊中]] UnitWeaponSystem::ActiveWeapon() 20121021
+## fire Phaser_1 to target 請見 [[攻擊與被擊中|AttackAndDamage]] UnitWeaponSystem::ActiveWeapon() 20121021
 ## 武器發射時的起點設定 20121021
 # AI 敵人會發砲 不會一直追來撞 20121028
 # 完成發射武器光雷
