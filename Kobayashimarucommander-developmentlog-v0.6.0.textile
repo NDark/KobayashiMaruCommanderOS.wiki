@@ -4,7 +4,7 @@ h1. Kobayashi Maru Commander 小林丸指揮官 v0.6.0 開發日誌
 
 # 整理程式碼 20121204
 # 臭蟲: 檢查武器推動的作用 調整加強 ShiftEffect 推動的基本量 20121204
-# 文件 整理 [[ControlPanel的運作]] 20121204
+# 文件 整理 [[ControlPanel的運作|ControlPanelProcess]] 20121204
 # 將座標回復(攝影機由+y軸打)為原始狀態 20121204
 差別 
 ## 場景原本有對x軸轉 -90 度 , 改為不轉
