@@ -26,8 +26,8 @@ h2. 注意事項
 
 h2. 參考資料
 
-# [[單位的描準系統]]
-# [[部件的建構流程]]
+# [[單位的描準系統|UnitSelectionSystem]]
+# [[部件的建構流程|ComponentCreation]]
 # GUIUpdate
 # UnitSelectionSystem
 # LevelGeneration
