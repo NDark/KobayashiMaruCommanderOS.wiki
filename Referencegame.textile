@@ -1,3 +1,5 @@
+{}
+
 h1. 參考遊戲
 
 # Super Star Trek (2D Graphics) v2.0 Alpha ( 04/18/12 )
