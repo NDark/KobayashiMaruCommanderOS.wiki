@@ -1,0 +1,30 @@
+[[功能清單|Script]]
+
+h1. 主更新
+
+h2. 參考script 
+
+# MainUpdate.cs
+
+h2. 內容
+
+# 可以透過各後門來決定更新的步驟
+# 有一註冊船隻名稱串列 List<string> UnitNamesList
+用來讓產生船隻時把物件名稱註冊到此串列上一併更新
+# 有一移除船隻名稱串列 List<string> removeUnitList
+用來檢查船隻存活時記錄,檢查完畢後一併移除,避免邊檢查邊移除的窘境
+
+h3. Update()
+
+根據註冊的船隻進行更新
+
+# CheckUnitAlive() 檢查船隻存活與否
+# RemoveDeadUnit() 從m_UnitNamesList清單中移除那些不需要存活的船隻
+# UpdateSpeed() 更新速度
+# UpdatePosition() 更新移動位置
+## 取得船隻脈衝速度現在值計算下一個移動位置
+## 根據場景檢查可移動範圍
+## 移動物件
+# DriftPosition() 更新漂移
+# 清除漂移向量 ClearDriftVec()
+# UpdateRotate() 更新旋轉
