@@ -32,12 +32,12 @@ h2. 沿革
 
 h2. 參考資料
 
-# [[攻擊與被擊中]]
-# -GUIUpdate.cs- [[主要GUI更新]]
+# [[攻擊與被擊中|AttackAndDamage]]
+# -GUIUpdate.cs- [[主要GUI更新|GUIUpdate.cs]]
 # GUI_MouseCursor.cs 
 # ClickOnThisCollider.cs
 # MainCharacterController.cs
-# [[功能清單]]
+# [[功能清單|Script]]
 ## ControlPanelActive.cs 
 ## ControlPanelUnActive.cs
 # ConstName.cs
