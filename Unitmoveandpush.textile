@@ -1,0 +1,31 @@
+{{}}
+
+h1. 單位的移動與推動
+
+h2. 說明
+
+# 單位的改變位置分為幾種
+## 因為引擎的發動而前進，在MainUpdate.cs中檢查船隻的引擎來決定速度，統一移動各單位。
+## 因為外力而漂流，在單位資料 UnitData.cs 中有一變數 m_ForceToMoveVec 提供給各界來加總外力到此單位上，
+在引擎未發動時（單位呈現飄流狀態），會將此總和向量套用到單位的移動上，每個畫格清空。相反地，引擎發動時就不會有漂流力作用在單位上。
+## 立即推動，單位碰撞時，因為不希望單位持續碰撞，所以製造一個相反的力量（向量），將單位彈開（立即移動）。
+## 其他直接移動，如事件MoveObjectPositionConditionEvent發動時直接移動單位。
+
+h2. 參考資料
+
+# CollideOnThisCollider.cs
+# MainUpdate.cs
+# UnitData.cs
+# PullForce.cs
+# PushForce.cs
+# ShiftEffect.cs
+# MoveObjectPositionConditionEvent.cs
+
+
+h2. 漂流力
+
+# 主要來自於以下幾種情境
+## 牽引光束，發動時會套用PullForce在單位上，關閉牽引光束後一段時間自動消失。
+## 因為隕石死亡而產生的新隕石套用一個一段時間的推力PushForce將隕石推開。
+## 武器造成的推力，當光炮或光雷擊中目標，造成傷害時，將ShiftEffect這個傷害特效（DamageEffect）套用上去，推動結束後自動消失。
+## 隕石的隨機移動，因為隕石沒有引擎，又希望移動，所以在 AI_RandomMove 中給予此漂流力。
