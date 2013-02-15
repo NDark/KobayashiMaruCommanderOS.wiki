@@ -7,7 +7,7 @@ h1. 功能清單
 
 本頁面說明專案中各項script
 
-h2. [[主更新]] : MainUpdate.cs
+h2. [[主更新|MainUpdate]] : MainUpdate.cs
 
 h2. [[功能清單GUI]]
 
