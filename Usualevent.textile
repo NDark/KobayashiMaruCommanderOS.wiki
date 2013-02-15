@@ -1,0 +1,141 @@
+[[功能清單|Script]]
+
+{{toc}}
+
+h1. UsualEvent事件
+
+
+h2. UsualEventFactory 依照名稱產生基本事件實體的工廠
+
+h2. UsualEvent 基本事件
+
+# Update()
+# ParseXML()
+
+h2. ConditionEvent 條件事件
+
+# ParseForChildren() 會分析XML內的子節點，決定條件的類型
+
+h3. ActiveConversationConditionEvent 啟動對話事件
+
+# 啟動對話的Key
+
+h3. ActiveCountDownConditionEvent 啟動倒數計時事件
+
+# 總時間
+
+h3. ActiveElapsedTimeConditionEvent 啟動經過時間事件
+
+h3. AlterScriptConditionEvent 調整script時間事件
+
+# 調整的script名稱
+# 調整的物件名稱
+# 調整的內容
+
+h3. EnableBattleEventCameraManagerConditionEvent 啟動及設定戰場特寫管理器事件
+
+# 啟動
+# 戰場特寫的播放時間
+
+h3. ReplaceAIConditionEvent 切換AI的事件
+
+
+參數
+# ObjectName{0} 目標群組
+# RemoveAIName 移除AI名稱
+# AddAIName 新增AI名稱
+
+h3. ShowMessageConditionEvent 顯示訊息的事件
+
+# MessageIndex 訊息內容的索引
+
+
+h3. EnableEnergyManipulatorPanelConditionEvent 啟動能源面板的時間事件
+
+# 啟動
+
+h3. EnableMiniMapConditionEvent 啟動小地圖時間事件
+
+# 啟動
+
+h3. MoveObjectPositionConditionEvent 移動物件的時間事件
+
+# ObjectName 目標物件
+# 目標地點 使用 Position3D 相同的標籤
+
+h3. PlayBackgroundMusicConditionEvent 播放背景音樂時間事件
+
+# AudioName 播放的音效名稱
+
+h3. RandomizeObjectsConditionEvent 將指定物件隨機排序時間事件
+
+# ObjectMax 有幾個物件 
+# ObjectName{0} 物件串列 從零開始
+
+
+h3. PlayAnimationConditionEvent 碰撞後播放動畫事件
+
+# 播放物件 AnimationObjectName
+# 子物件 AnimationChildObjectName
+# 動畫名稱 AnimationName
+
+h2. TimeEvent 時間事件
+
+# 有開始與結束兩個時間點的觸發事件
+# 持續準備好
+# 開始事件
+# 持續啟動中
+# 結束事件
+# 持續結束中
+# 必須指定參數
+## StartSec
+## ElapsedSec
+
+h3. AudioPlayTimeEvent 播放音效事件
+
+參數
+# 起始時間
+# 結束時間
+# m_AudioClipName 發出聲音名稱
+# m_EventManagerObj 事件處理器 的物件(用來呼叫audio source)
+
+h3. EnemyGenerationPipelineEvent 敵人產生的排隊事件
+
+# 會依照指定的對象排隊在該對象之後產生
+# CheckPipelineUnitName 檢查的目標
+# 要產生的單位 使用EnemyGeneration的標籤
+
+h3. GUITextureShowTimeEvent GUITexture顯示時間事件
+
+參數
+# m_Trigger 觸發開始與結束的計時器
+# m_TargetObjectName 目標物件名稱
+# m_AudioClipName 發出聲音名稱
+# m_EventManagerObj 事件處理器 的物件(用來呼叫audio source)
+
+h3. JumpEffectTimeEvent 跳躍特效產生時間事件
+
+# TargetObjectName 目標地點
+# Vortex 是否有漩渦
+
+h3. SetLevelObjectiveTimeEvent 設定勝利失敗目標圖示的時間事件
+
+# 勝利與失敗的目標圖示並非一開始就顯示，可能到一定時間顯示
+# 當玩家按掉關閉目標說明時才顯示
+# objectName 要設定的勝利失敗目標GUI物件
+# switchObjectName 切換按鈕名稱
+
+h2. CameraRoutesEvent 攝影機運作事件
+
+# 全部攝影機路線運作計時器
+# 一次的路線經過計時器
+# 啟動時是否要關閉Camera
+# 啟動時是否要關閉MiniMap
+# 啟動時間
+# 路線截點
+# 目前走到哪個路線節點
+
+h2. Level9ChangeTargetConditionEvent 第九關敵人改變目標時間事件
+
+# 客製化的事件
+# 會去取得賽隆基地船指定呼叫函式
