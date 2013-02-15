@@ -153,7 +153,7 @@ h2. 單位的資料結構
 
 請參考 [[功能清單|Script]] UnitData : [[單位的資料結構|UnitData.cs]]
 
-h2. [[部件]]
+h2. [[部件|Component]]
 
 h1. 介面
 
