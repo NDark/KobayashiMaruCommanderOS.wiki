@@ -23,7 +23,7 @@ h1. KobayashiMaruCommander 小林丸指揮官 v0.3.0 開發日誌
 ## 創造出來的物件必須存一份指標在 UnitData - UnitComponentData
 這樣未來把資料放到 Weapen3DObject Shield3DObject時 才知道要怎麼統一 從UnitData找到那些物件 避免找錯.
 # 重構 : 傷害特效的整合 20121111
-## 整理 文件[[攻擊與被擊中]]
+## 整理 文件[[攻擊與被擊中|AttackAndDamage]]
 # 復原 攝影機震動特效
 # 復原 防護罩震動特效
 # 重構 : 將武器特效物件的更新做成script 綁定在prefab上面, 將weaponset資料複製到特效物件的script上 20121112
