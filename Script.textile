@@ -44,7 +44,7 @@ h3. InitializeStrsManager 初始化語言管理器
 
 h2. Level
 
-h3. [[關卡讀檔]] LevelGenerator
+h3. [[關卡讀檔|LevelGenerator]] LevelGenerator
 
 h3. BackgroundObjInitialization.cs 背景初始化 
 
