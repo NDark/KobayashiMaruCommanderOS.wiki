@@ -55,7 +55,7 @@ WeaponSystem 也會使用到 ShieldSet 裡面的資料 來做更新
 
 h2. 未來走向 
 
-# [[20121210 關於小林丸目前的走向]]
+# [[20121210 關於小林丸目前的走向|20121210 Future of KobayashiMaruCommander]]
 ## 私掠者: 任務經營導向 -> 船艦 武器 商業貨物的多樣化.
 ## StarFleetCommander: 戰鬥導向 -> 多人玩 , 容易的操作 , 船艦的改裝.
 ## Bridge Commander: 任務導向 -> 關卡的設計 , 參數的調整 
