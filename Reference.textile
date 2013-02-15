@@ -16,8 +16,7 @@ http://www.vectorss.com/symbols/star-trek-symbols.html
 
 
 
-h1. [[資源取得的來源]]
+h1. [[資源取得的來源|ResourceLog]]
 
 [[資源取得網站清單|ResourceLocation]]
 
-h1. Unity筆記
