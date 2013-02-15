@@ -185,25 +185,25 @@ GUI_Selection01
 
 h2. 特寫訊息
 
-請參照 [[功能清單GUI]] 的 訊息系統 : MessageQueueManager
+請參照 [[功能清單GUI|ScriptGUI]] 的 訊息系統 : MessageQueueManager
 
 h2. 能源調配模組
 
-請參照 [[功能清單GUI]] 的 GUI_EnergyManipulator 能源控制器
+請參照 [[功能清單GUI|ScriptGUI]] 的 GUI_EnergyManipulator 能源控制器
 
 h2. 小地圖模組
 
-請參照 [[功能清單GUI]] 的 DrawMiniMap.cs
+請參照 [[功能清單GUI|ScriptGUI]] 的 DrawMiniMap.cs
 
 h1. 運作與重要功能
 
-h2. [[主更新]]
+h2. [[主更新|MainUpdate.cs]]
 
-h2. [[主角控制]]
+h2. [[主角控制|MainCharacterController.cs]]
 
-h2. [[攻擊與被擊中]]
+h2. [[攻擊與被擊中|AttackAndDamage]]
 
-h2. [[單位的描準系統]]
+h2. [[單位的描準系統|UnitSelectionSystem]]
 
 h2. 武器的創造
 
@@ -232,10 +232,10 @@ ex. Weapon_PhotonTorpedo01
 
 h2. WeaponDataSet 武器運作相關物件集 
 
-請見 [[功能清單]] 的 WeaponDataSet.cs 武器運作相關物件集
+請見 [[功能清單|Script]] 的 WeaponDataSet.cs 武器運作相關物件集
 
-h2. [[單位的移動與推動]]
+h2. [[單位的移動與推動|UnitMoveAndPush]]
 
-h2. [[UsualEvent事件]]
+h2. [[UsualEvent事件|UsualEvent]]
 
-h2. [[系統記錄及自動播放]]
+h2. [[系統記錄及自動播放|SystemLogAndAutoPlay]]
