@@ -2,8 +2,8 @@
 
 h1. KobayashiMaruCommander 小林丸指揮官 v0.3.0 開發日誌
 
-# 文件 : [[部件的建構流程]] 20121107
-# 文件 : [[攻擊與被擊中]] 整理修改 20121107
+# 文件 : [[部件的建構流程|ComponentCreation]] 20121107
+# 文件 : [[攻擊與被擊中|AttackAndDamage]] 整理修改 20121107
 # 重構 : 新增ObjectSet 用來設定名稱與取得物件的資料結構 20121108
 # 臭蟲 : 敵人碰到隕石跟 玩家也會扣血 20121109
 # 文件 : 功能文件的重新review. 20121108 20121109 20121110
@@ -15,7 +15,7 @@ h1. KobayashiMaruCommander 小林丸指揮官 v0.3.0 開發日誌
 ## 跟 ComponentParam一樣建立 WeaponParam的parsing 同樣使用ComponentName作索引.
 # 重構 : 整合 GUI中 UnitData更新 Target與MainCharacter的部份 20121110
 # 重構 : 整合 GUI中 Shield 與 Weapon更新的方式 20121110
-# 文件整理 [[UnitData介面創造]]  20121111
+# 文件整理 [[UnitData介面創造|UnitDataGUICreation]]  20121111
 # 重構 : 石塊更新統一暫停的方式 20121111
 ## 將移動量堆在 UnitData::m_ForceToMoveVec 上 然後在MainUpdate統一做更新
 注意 每個畫格必定清除 避免停止後一次跳太多的現象
@@ -80,7 +80,7 @@ data set是否要放在武器data set中? 發射時是否要透過武器系統?
 # 把牽引光束的貼圖反過來 20121123
 # 臭蟲: 修正推力 20121123
 # 把WeaponDataSet的GameObjectName改為NamedObject 20121123
-# 文件: [[牽引光束]] 20121124
+# 文件: [[牽引光束|TrackorBeam]] 20121124
 # 重構: 調整prefab的路徑 20121124
 # 關卡選擇場景 重新修正讀場景的方式 20121124
 # 重要新功能 : 小地圖 20121124
