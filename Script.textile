@@ -84,7 +84,7 @@ h2. AutoPlayMachine 自動播放
 # 目前還未完成
 # 掛在 GlobalSingleton 下
 # 預設是關閉
-# 請參考 [[系統記錄及自動播放]]
+# 請參考 [[系統記錄及自動播放|SystemLogAndAutoPlay]]
 # 會讀取系統紀錄的文件 SystemLogKeep.txt
 # 依照系統紀錄來檢查時間同時觸發內容
 
@@ -135,7 +135,7 @@ h3. CollideOnThisCollider 船隻碰撞處理
 # 傷害值顯示的持續時間是 1.0秒
 # 製造攝影機震動效果的持續時間是0.5
 
-h2. [[功能清單AI]]
+h2. [[功能清單AI|ScriptAI]]
 
 
 h2. Camera
