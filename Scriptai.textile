@@ -1,0 +1,247 @@
+[[功能清單|Script]]
+
+{{toc}}
+
+
+h1. 功能清單AI
+
+
+h2. AI_Base
+
+# AI的基本類別
+# AI的狀態
+<pre>
+	[System.Serializable]
+	public enum AIBasicState
+	{
+		UnActive = 0 ,
+		Initialized ,	// 初始化取得資訊
+		Active ,  // 啟動中
+		Closed , //已經結束
+	}
+	
+	protected StateIndex m_State = new StateIndex() ;
+</pre>
+# CheckUnitData() 檢查單位是否合理
+# CheckWeaponSys() 檢查武器系統是否存在
+# CheckTarget() 檢查目標是否合理
+# RetrieveData() 取得本AI需要的資料
+# RetrieveParam() 自 UnitData::m_SupplementalVec取得一筆參數
+
+h2. AI_FireToClosestEnemy : 對接近目標開火
+
+# 攻擊型AI的基礎類別
+# 狀態
+<pre>
+	// AI_FireToTarget 的狀態
+	[System.Serializable]
+	public enum AI_Fire_State
+	{
+		UnActive = 0 ,			// 未啟動
+		CheckUnitData ,			// 檢查資料是否真確
+		FindATarget ,			// 尋找感測器中的可能
+		MoveToTarget ,			// 嘗試取得戰略位置
+		MoveToSubTarget ,		// 移動到其他目標
+		StopAndFireToSubTarget ,	// 攻擊其他目標
+		StopAndFireToTarget ,	// 發動攻擊
+		WaitForReload ,			// 等待武器填充
+		End ,
+	}
+</pre>
+# 參數 透過 RetrieveData() 取得
+## 開火後停滯時間 WaitForReloadSec : 在補充資料中設定,通常要設定一個大於填充時間的緩衝時間,避免AI單位一次把所有武器發射出去.但又不可以設定太長,讓AI單位老是使用同一個武器
+## 目前所有武器清單 m_WeaponKeywords : 可在補充資料中設定,讓AI單位使用其中一種武器.目前最多可以填10項.如果不填,AI單位會以不指定的方式請求武器系統.
+使用時就是自清單中隨機取出一筆資料
+# 變數 
+## 最小武器距離 m_MaximumWeaponRange 向武器系統請求而來的最小武器距離
+武器使用最小距離的原因
+如果紀錄最大距離，那麼AI就永遠只知道進入到最長的武器攻擊距離，這會導致較短的武器都不能使用。
+因此會分兩種，
+1是無指定的，就必須取得最短攻擊距離。
+2是有指定的，那麼應該在每次攻擊決定武器後就取得一次攻擊距離。
+# 運作
+未啟動->取得資料->尋找目標->移動目標->攻擊目標->填充->尋找目標
+## 尋找目標 FindATarget()
+向感測系統請求最接近的非我族類單位
+## 檢查武器並移動 CheckWeaponAndMoveToTarget()
+檢查目前是否能夠攻擊，如果可以就切換到攻擊狀態
+如果不行就往目標移動
+## 發射武器 FireWeapon()
+## 檢查填充時間然後回到某個狀態 CheckReloadAndBackTo()
+## IsAnyObstacleInfrontOfUs() 判斷有無障礙物，傳回閃避點
+## CalculateSubTarget() 計算閃避點
+# m_SubTarget 子目標 某些AI在主要目標之外還要暫存子目標
+# m_SubTargetPosition 子目標位置 某些AI在主要目標之外還要移動到其他目標
+# m_EvasionRotateAngle 閃避的旋轉角度，轉角越大越會離開目前航道
+# m_BlockAngle 被阻擋的檢查角度 
+# m_BlockRangeSquare 被阻擋時的檢查距離平方
+# m_ReachDistanceSquare 抵達第二目標位置的檢查距離
+
+h3. AI_FireToClosestEnemy2 
+
+# 繼承 AI_FireToClosestEnemy
+# 會閃避友軍的版本
+# CheckMoveToTarget() 前往第二目標
+
+h3. AI_FireToTarget : 對目標開火
+
+# 繼承 AI_FireToClosestEnemy
+# 參數
+## 需指定目標 TargetName
+## 發射後等待時間 WaitForReloadSec
+# 其中會檢查 AI單位與目標單位的 方向 來決定要移動還是開火.
+# KeepRetrieveData() 一開始在未啟動時,會有一段時間檢查AI單位的生命狀態,才開始AI的行為.
+## m_MaximumRetrieveDataTime
+# 攻擊開火 FireWeapon()
+## 無法開火回到移動到目標
+
+h3. AI_FireToTarget2 : 對目標開火 並閃避障礙物
+
+# 繼承 AI_FireToTarget
+# 變數 
+## 閃避後的轉角 m_EvasionRotateAngle
+## 距離第二目標停下的距離 m_ReachDistanceSquare
+# 記算第二(移動)目標 CalculateSubTarget()
+記算對障礙物的左右轉各一個位置,判定哪個位置比較好.
+# 前往第二目標 CheckMoveToTarget()
+前往第二目標時速度減半
+
+h3. AI_FireToTarget3 : 對目標開火 並攻擊障礙物
+
+# 繼承 AI_FireToTarget2
+# 判斷有無可攻擊的障礙物 IsAnyAttacableObstacleInfrontOfUs()
+## 傳回目標單位
+## 會判斷不是陣營才能開火
+
+
+h3. AI_FireToTarget4 : 對目標開火 填充時轉向
+
+# 繼承 AI_FireToTarget
+# 填充時轉向 RotateToDefenseSide()
+會取得防護罩的權重方向來做轉向
+
+h3. AI_FireToTarget5 : 對目標開火 並會閃避障礙物及攻擊障礙物
+
+# 繼承 AI_FireToTarget3
+# 判斷有無敵人或友軍障礙物 IsAnyEnemyOrObstacleInFrontOfUs()
+## 如果不是友軍則傳回 攻擊單位
+## 如果是友軍則傳回 障礙物位置
+# 覆寫 計算移動目標 CalculateSubTarget()
+會依照與障礙物的距離放大閃避距離
+
+h3. AI_FireToTarget6
+
+# 繼承 AI_FireToTarget5
+# 會使用能源控制器
+# 覆寫 CheckWeaponAndMoveToTarget() 檢查武器並移動 , 會檢查是在範圍內 還是不能發射
+# 覆寫 FireWeapon() 會檢查是在範圍內還是不能發射
+# ReRoutePowerToTheEngine() 能源轉向到引擎
+# ReRoutePowerToTheWeapon() 能源轉向到武器
+
+h3. AI_MoveRoutes2 移動並攻擊
+
+# 繼承 AI_FireToClosestEnemy2 因此是攻擊系而非移動系
+# 但是取得移動的參數
+##  "RoutePosition{0}" 
+## "judgeDistance"
+# GoToDestination() 移動到位置
+# 如果有敵人會先切換到攻擊，結束才回來繼續移動
+
+h2. AI_TargetTo : 朝向某目標移動AI
+
+# 移動系的基礎AI
+# 參數 
+TargetName 目標名稱
+# 主要分為兩個狀態 AI單位活著就是追擊 AI單位死亡就是停止
+# 往目標移動 ChaseTarget()
+
+h3. AI_CollideTo 朝向某目標並檢查碰撞
+
+# 繼承 AI_TargetTo
+# m_ShockwaveDamage 震波傷害值，可由參數中設定
+# m_DetectRange 偵測距離，可由參數中設定
+# CheckCollideWithSomeone() 會去檢查碰撞，使用 WhenCollideOnCollider
+# 呼叫Suicide() 自我消滅 放出震波特效 Template_Effect_Weapon_Shockwave01
+
+h3. AI_MoveToDestination
+
+# 繼承 AI_TargetTo 
+# 移動到指定位置物件
+# 參數 從 m_SupplementalVec 取得必要資訊
+## 目標位置物件名稱 TargetName 
+## 判斷是否已經抵達距離 judgeDistance 
+# 前往目標 GoToDestination()
+
+h3. AI_MoveRoutes : 前往一連串位置
+
+# 繼承 AI_MoveToDestination
+# 參數 
+## 位置點 RoutePosition{0}
+目前最多分析10個,從0開始
+## "judgeDistance"	
+# 前往指定位置 並判斷是否到位後要切換下一個目標 GoToDestination()
+## 到達後要停止移動
+
+h3. AI_RandomMove : 隨機移動AI
+
+# 繼承 AI_Base
+狀態分為 未啟動 移動 切換目標
+<pre>
+public enum AI_RandomMoveState
+{
+	UnActive ,		// 未啟動
+	KeepMoving ,	// 移動
+	ChangeCourse ,	// 切換目標
+}
+</pre>
+# 每一段時間計算一次下次漂移的方向及轉速
+# 漂移 直到下一個週期來到
+# 目前將漂移的位移量存到 m_ForceToMoveVec 中 由 main update來更新位置
+# m_ChangeCourseTrigger 改變目標的倒數計時
+# 參數 
+## DriftSpeed 飄移速度 m_DriftSpeed
+## RotateAngularSpeed 旋轉速度 m_RotateAngularSpeed
+# 周期的時間也加上隨機量
+
+h2. AI_PowerUpAndReplaceAI : 能源上線 並取代AI
+
+# 繼承 AI_Base
+# 參數
+## 增加的 AI 名稱 addAIName
+# 能源上線 PowerUp()
+## 將各部件的能源拉到最高
+## 新增AI
+# 結束後摧毀自己
+
+h2. AI_CreateSelf
+
+# 沒有繼承AI_Base
+# 物件死亡時創造自己
+# 但由於關卡結束時物件也會死亡,此時就不可以複製.
+# 因此判斷機制為檢查 單位的死亡狀態,呈現死亡時才觸發複製機制
+# 必要資訊為
+m_RaceName 
+m_SideName
+m_SelfDataTemplateName 
+m_SelfPrefabTemplateName 
+m_SelfSupplementalVec 
+m_SelfUnitName 
+# 名稱會變長
+# 重生時會使用 PushForce 讓物件強制移動不要停留在原本的位置.
+# 重生前會檢查是否有必要產生子代prefab資源,增加變化.
+## m_CreatSelfPercentage 重生的機率(有可能不會重生)
+
+h3. AI_CreateSelf2 
+
+# 分裂版本的 AI_CreateSelf (繼承)
+# 產生兩個
+# 產生時分別朝向相反方向飛去
+# 覆寫函式 CreateSelf()
+
+h2. AI_CylonBaseShip09 第九關賽隆基地船的特製AI
+
+# 會產生賽隆私掠者
+# 會產生賽隆導彈
+# 週期檢查產生固定三個私掠者
+# 週期檢查產生兩個導彈
+# ReplaceTargetName() 被外界呼叫更改目標，同時會更改存活中的私掠者與導彈的目標
