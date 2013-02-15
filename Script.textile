@@ -9,9 +9,9 @@ h1. 功能清單
 
 h2. [[主更新|MainUpdate.cs]] : MainUpdate.cs
 
-h2. [[功能清單GUI]]
+h2. [[功能清單GUI|ScriptGUI]]
 
-h3. [[Conversation System 對話系統]]
+h3. [[Conversation System 對話系統|ConversationSystem]]
 
 h2. InitializeInformationSequence 初始化資訊頁面群
 
