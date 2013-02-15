@@ -121,7 +121,7 @@ h2. 關卡導論
 # 譬如說tutorial的關卡有tutorial的事件處理器。其他關卡不需要。
 
 
-h2. [[關卡背景場景座標]]
+h2. [[關卡背景場景座標|Levelbackgroundscenecoordinate]]
 
 h2. 攝影機座標
 
