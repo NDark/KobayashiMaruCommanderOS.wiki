@@ -307,7 +307,7 @@ Time trigger with start time and elapsed time to end.
 ## make sure call Rewind() before each using.
 ## call IsCountDownToZero() to check it.
 
-h2. [[UsualEvent事件]]
+h2. [[UsualEvent事件|UsualEvent]]
 
 h2. Condition
 
