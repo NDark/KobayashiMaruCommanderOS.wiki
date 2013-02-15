@@ -131,7 +131,7 @@ h2. 攝影機座標
 # 高度會影響看到的範圍
 # 沒有旋轉
 
-h2. [[關卡讀檔|LevelGenerator]]
+h2. [[關卡讀檔|LevelGenerator.cs]]
 
 
 h1. 單位與部件
