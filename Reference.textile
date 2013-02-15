@@ -1,0 +1,23 @@
+{{toc}}
+
+h1. 參考資料
+
+# [[參考遊戲|ReferenceGame]]
+# 參考GUI
+## Infographics: The final User Interface?
+http://conceptmodeler.wordpress.com/tag/ui/
+http://conceptmodeler.files.wordpress.com/2009/04/ingr_lcars_sovereign.jpg
+# star date calculator
+http://www.stoacademy.com/tools/stardate.php
+http://www.stevepugh.net/fleet/stardate.html
+-http://www.hillschmidt.de/gbr/sternenzeit.htm-
+# star trek symbol
+http://www.vectorss.com/symbols/star-trek-symbols.html
+
+
+
+h1. [[資源取得的來源]]
+
+[[資源取得網站清單|ResourceLocation]]
+
+h1. Unity筆記
