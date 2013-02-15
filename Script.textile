@@ -510,7 +510,7 @@ h3. 單位的初始化系統 : UnitInitialization
 # 指定 初始位置 與 初始轉向
 # 將本物件註冊到 MainUpdate 中
 
-h3. [[單位的描準系統]] : UnitSelectionSystem
+h3. [[單位的描準系統|UnitSelectionSystem]] : UnitSelectionSystem
 
 h3. 單位的武器系統 : UnitWeaponSystem
 
