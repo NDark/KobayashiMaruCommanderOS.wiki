@@ -431,7 +431,7 @@ h3. 單位的資料結構 : UnitData.cs
 
 h3. 主角控制 : MainCharacterController
 
-[[主角控制]]
+[[主角控制|MainCharacterController.cs]]
 
 h3. UnitClickPlaneAutoAlignCamera 單位的點選物件自動對攝影機校正
 
