@@ -1,0 +1,94 @@
+[[功能清單GUI|ScriptGUI]]
+
+h1. 主要GUI更新
+
+h2. 參考腳本
+
+GUIUpdate
+
+h2. 說明
+
+h3. Update() 
+
+# UpdateMainCharacterControlGUI() 更新選擇框
+# UpdateSelectTargetUnitDataGUI() 更新選擇目標UnitDataGUI
+# UpdateMainCharacterSelectionGUI() 更新主角UnitDataGUI
+
+# 更新主角的主介面（主角）
+## 更新節流閥
+取得 節流閥物件 GUI_PulseEngineRatio
+取得單位脈衝比例來計算長度比例最長是 節流閥物件的圖像長度 (100)
+## -目前脈衝速度- (目前不需要先關閉)
+## -目前朝向- (目前不需要先關閉)
+# 更新主角選擇框的部份
+## 依據註冊的選擇框與及對象
+## 把對象的位置計算傳給選擇框物件的座標更新之
+## 有幾種情形選擇框會強制關閉
+### 對象名稱錯誤
+### 對象物件不存在(譬如說對方物件已經被移除)
+### 對象物件不在生存狀態(譬如說對方物件正在死亡中)
+### 對象物件已經離開畫面
+
+h2. 其他功能
+
+h3. DestroyTargetUnitDataGUI() 摧毀選擇物件的UnitDataGUI
+
+Destroies the target unit data GUI background object ( and its relative child )
+clear target GUI background object name.
+摧毀 Background 物件 其他掛在其下的物件都會一併摧毀
+
+h3. CreateSelectTargetUnitDataGUI() 創造選擇物件的UnitDataGUI
+
+呼叫 CreateUnitDataGUI() 創造之.
+
+h3. CreateUnitDataGUI() Create GUI for unit data
+
+依照傳入的單位物件及樣本物件來創造一系列GUI物件
+
+h3. UpdateGUIComponentObject() 更新部件的GUI的資料
+
+呼叫 UpdateGUITextureBar() 來更新
+
+h3. UpdateGUITextureBar() 更新 GUITexture 的長度
+
+h3. UpdateGUIText() 更新 GUIText的顏色
+
+
+h3. UpdateAllGUIObjsOfGUIComponent()
+
+更新一個部件的各個UnitDataGUI物件
+呼叫 UpdateGUIComponentObject() 更新HP
+呼叫 UpdateGUIComponentObject() 更新Reload
+呼叫 UpdateGUIText() 更新 Label
+
+h3. UpdateUnitDataGUI() 
+
+更新單位的所有部件的資料
+呼叫 UpdateAllGUIObjsOfGUIComponent()
+
+h3. SetUnitDataGUITexture() 設定 GUITxture
+
+h3. SetUnitDataGUIText() 設定 GUIText
+
+h3. UpdateSelectTargetUnitDataGUI() 更新目標物件的UnitDataGUI
+
+h3. UpdateMainCharacterControlGUI() 更新主角物件的UnitDataGUI
+
+h3. CreateMainCharacterUnitDataGUI() Create the unit data GUI for main character
+
+h3. UpdateScreenPositionOfThisGUISelectionObject()
+
+This function will update screen position and valid of this selection GUI object
+更新選擇框的位置
+
+h3. UpdateMainCharacterSelectionGUI() 
+
+Update Main Character Selection GUI
+更新主角選擇框資訊
+
+h3. UpdateMouseGUI() 切換更新滑鼠游標
+
+h3. GUIObjNameSet
+
+GUI物件集合
+每個單位之下的UnitData GUI我們用一個集合把她們收集起來.
