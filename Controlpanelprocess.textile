@@ -1,3 +1,5 @@
+{{}}
+
 h1. ControlPanel的運作
 
 h2. 說明
