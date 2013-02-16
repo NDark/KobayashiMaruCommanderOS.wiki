@@ -10,6 +10,28 @@ h2. 說明
 
 h2. [[緣起與作者的話|Author]]
 
+h2. 小林丸指揮官開源計劃
+
+<pre>
+各位好，如各位所知，小林丸指揮官的專案已經告一段落。
+我也如之前所說的將專案開放原始碼出來，希望拙作能有參考的價值。
+連結如下
+
+# project home: https://github.com/NDark/KobayashiMaruCommanderOS
+# Git clone: https://github.com/NDark/KobayashiMaruCommanderOS.git
+# wiki: https://github.com/NDark/KobayashiMaruCommanderOS/wiki
+
+其中程式碼的部份是以BSD的授權方式釋出。
+素材釋出的部份除了少數有談到授權，少數是我自己製作之外，
+大部分都以黑白方式，少部分用縮減解析度方式處理，
+音訊沒有版權的部份則以縮減為10秒(或更短)的方式釋出。
+避免開源計畫的下載者拿到不確定版權的素材。
+
+我試過是可以正常用Unity開啟下載的專案。
+
+如果各位對小林丸指揮官或開源專案有任何問題與意見，都請直接與我聯絡，謝謝。
+</pre>
+
 h2. 設計概念與討論
 
 # [[StarTrekShipCommander設計草稿|StarTrekShipCommanderDesignSketch]]
