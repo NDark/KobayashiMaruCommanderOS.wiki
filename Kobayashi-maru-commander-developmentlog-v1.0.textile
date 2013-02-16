@@ -20,7 +20,7 @@ h1. Kobayashi Maru Commander 小林丸指揮官 v1.0 開發日誌
 # 重構 將事件切成條件與執行兩塊部份 20130115 (2hour) 20130116 (2hour) 20130117 (2hour)
 ## 重構 VictoryCondition
 ## 重構 UsualEvent
-# 製作推移的文件 [[單位的移動與推動|UnitMovementAndPush]] 20130118 (4hour)
+# 製作推移的文件 [[單位的移動與推動|Unitmoveandpush]] 20130118 (4hour)
 # 修正 滑鼠移動點選目標應該先移動再出現的錯誤 20130118 (4hour)
 # 重構 ConditionEvent 加上 多重條件 20130118 (4hour)
 # 調整 第九關的事件，讓銀河號被摧毀時AI及事件運作正常。 20130119 (6hour)
