@@ -10,6 +10,9 @@ h1. Kobayashi Maru Commander 小林丸指揮官 v1.0
 
 h2. 最新消息( what's new )
 
+# v1.0.1
+## 開啟OpenSourceProject的資訊頁面
+
 h2. 畫面截圖(screenshot)
 
 選擇主角船艦
