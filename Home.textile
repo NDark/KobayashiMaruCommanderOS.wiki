@@ -72,6 +72,24 @@ h1. 已完成工作紀錄
 最近已經完成（未整理）的工作紀錄
 
 
+# 小林丸OpenSource釋出計畫
+## 程式碼的授權 (done)
+## 製作Branch 20130216
+## 修改Branch上的素材 20130216
+## 開啟github的專案 (done)
+## 上傳專案GIT 20130216
+## 上傳文件 20130214 20130215 
+### 1.0 的開發日誌 20130216
+### resource log and resource location 20130216
+### 發布注意事項 20130216
+### Kobayashi Maru Commander Open Source Project Wiki 20130216
+### 功能清單 20130216
+### 參考資料 20130216
+### 概念與討論 20130216
+### 資源授權表 ResourceCopyrightTable 20130216
+## 製作小林丸指揮官OS的宣傳頁面 20130214
+
+
 
 h1. 未來工作備註或需討論事項
 
