@@ -1,4 +1,4 @@
-[[資源取得的來源|ResourceLog]]
+[[資源取得的來源|ResourceLog]] ResourceLog
 
 h1. 資源取得網站清單
 
@@ -40,6 +40,7 @@ http://www.reconnections.net/trans_portals1.htm
 http://www.turbosquid.com/FullPreview/Index.cfm/ID/313373
 
 User interface and missionary images: 
+http://aqu-transmission.blogspot.tw/2010/08/top-5-mis-naves-favoritas-de-ciencia.html
 http://belleofthecarnival.com/2011/10/02/one-question/
 http://blog.timesunion.com/opinion/nuclear-strategy-a-cold-war-relic/16910/nuclear-bomb-2/
 http://bytescout.com/products/developer/pdfsdk/bytescoutpdf_drawing_circle.html
@@ -47,12 +48,14 @@ http://desingarts.wordpress.com/tag/button/
 http://dvgrabgui.sourceforge.net/
 http://funny-pictures.feedio.net/communicator-badge-why-no-tng-star-trek-online-forums/shadowdalecreations.com*star-trek_nemesis_com.jpg/
 http://geektyrant.com/news/tag/gangnam-style
+http://gregrickaby.com/2012/03/how-to-use-github.html
 http://inspiredliving.tv/2012/10/passion-friend-or-foe-you-decide/
 http://members.shaw.ca/kamloopscanadians/canadaday.htm
 http://memory-beta.wikia.com/wiki/File:Klingon_Empire.jpg
 http://mizzrapptz.webs.com/apps/photos/photo?photoid=106966420
 http://noveldtales.blogspot.tw/2012/08/fire-breath-is-must.html
 http://nl.wikipedia.org/wiki/Bestand:New.gif
+http://people.tribe.net/cush/photos/036142e1-423d-4bc6-8668-0cbdbf75195d
 http://rathersplendid.net/home/pure-css-icons
 http://stexpanded.wikia.com/wiki/File:Logo_Ferengi.png
 http://totochi.blogspot.tw/2010/08/chinataiwan-flag.html
@@ -62,6 +65,7 @@ http://web.hallym.ac.kr/~physics/course/a2u/planet/asteroid.htm
 http://whatdaddysees.wordpress.com/2012/02/09/five-parental-hazards-how-to-avoid-them/
 http://www.123rf.com/clipart-vector/tnt.html
 http://www.armaghplanet.com/blog/what-would-you-see-flying-through-a-nebula.html
+http://www.flickr.com/photos/kennetzel/3864887797/
 http://www.ex-astris-scientia.org/
 http://www.fabuloussavers.com/StarTrek_screensaver_Voyager_Master_LCARS.shtml
 http://www.geniusnet.com/wSite/ct?xItem=16529&ctNode=104
@@ -76,6 +80,7 @@ http://www.st-minutiae.com/academy/history162/chapter1.html
 http://www.unspeakable.org/gallery/wallpapers/Abstract-Art/Abstract-Emblems-Symbols/normal_Balsavor-Star-Trek-Romulan-Emblem-1680x1050
 http://www.zazzle.com/computer_mouse_stickers-217267261660026177
 http://yannuk.deviantart.com/art/Space-Map-179772769
+
 
 Audio:
 http://en.board.bigpoint.com/bsgo/archive/index.php/t-282808.html
