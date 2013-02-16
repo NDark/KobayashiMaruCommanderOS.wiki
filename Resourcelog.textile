@@ -4,7 +4,7 @@
 
 h1. 資源取得的來源
 
-h2. [[資源取得網站清單|ResourceLocation]]
+h2. [[資源取得網站清單|ResourceLocation]] ResourceLocation
 
 h2. [[資源授權表|ResourceCopyrightTable]] ResourceCopyrightTable
 
