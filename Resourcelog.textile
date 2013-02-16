@@ -6,26 +6,33 @@ h1. 資源取得的來源
 
 h2. [[資源取得網站清單|ResourceLocation]]
 
+h2. [[資源授權表|ResourceCopyrightTable]] ResourceCopyrightTable
+
 h2. 星系背景
 
 # http://topwalls.net/wp-content/uploads/2012/04/black-hole.jpg
 http://topwalls.net/black-hole/
+Blackhole01Texture.png
 # http://www.daviddarling.info/images/black_hole.jpg
 http://www.daviddarling.info/encyclopedia/B/blackhole.html
 # http://images3.wikia.nocookie.net/__cb20121206160461/powerlisting/images/6/6d/Supermassive_black_hole.jpeg
 http://powerlisting.wikia.com/wiki/Black_Hole_Manipulation
+GUI_SelectScene_Level09_Singularity.png
 # http://3.bp.blogspot.com/-zaGG3YKTrJc/UHH1oDEJnCI/AAAAAAAAFSc/HVxT5i8OSf4/s1600/Mars.jpg
 http://www.unique-desire.com/2012/10/the-martian-planet-mars.html
+Planet01Texture.png
 # http://images1.wikia.nocookie.net/__cb20100113135844/starwars/images/4/4e/PurplePlanet-FT.jpg
 http://starwars.wikia.com/wiki/Planet
 # http://fc04.deviantart.net/fs71/f/2010/361/a/7/dark_space_by_thegamerpr0-d35rvz7.jpg
 http://thegamerpr0.deviantart.com/art/Dark-Space-191097763
+SceneBackground05.png
 # http://kgov.com/files/images/science/spiral-galaxy-on-edge.jpg
 http://kgov.com/real-science-friday?page=3
 # http://www.californiaindianeducation.org/science_lab/pics/space_photos/Space_Deep.jpg
 http://www.californiaindianeducation.org/science_lab/deep_space.html
 # http://archives.frederatorblogs.com/floyd/files/2008/04/space_bg8574.jpg
 http://www.wallpapersonweb.com/image-62382.html
+SceneBackground04.png
 # http://www.pedals2people.org/wp-content/uploads/2011/07/Space.jpg
 http://www.pedals2people.org/2011/07/24/space-issues/
 # http://img.phombo.com/img1/photocombo/5912/602_HD_Space_wallpapers_Various_Sises-18.jpg_Leo.jpg
@@ -45,44 +52,60 @@ Nebula02Texture.png
 
 h2. 船隻
 
+# http://gaming.trekcore.com/starfleetcommand3/ships/kvort.jpg
+http://gaming.trekcore.com/starfleetcommand3/ships.html
+KlingonBirdofPreyTexture.png
 # http://www.cstse.es/wp-content/uploads/2009/05/narada02sideview-02copy-copy_791.jpg
 http://www.cstse.es/?p=3325
 http://www.jamesclyne.com/resume.php
+RomulanNarada01.png
 # http://www.ex-astris-scientia.org/scans/eaves/scimitar-open-views.jpg
 http://www.ex-astris-scientia.org/scans/romulans1.htm
+RomulanScimitar01.png
 # http://www.ex-astris-scientia.org/scans/mechanics/borg-cube.jpg
 http://www.ex-astris-scientia.org/scans/borg1.htm
+BorgCube01.png
 # http://www.ex-astris-scientia.org/scans/factfiles/galaxy_dor.jpg
 http://www.ex-astris-scientia.org/scans/galaxy1.htm
+EnterpriseD.png
 # http://www.strategic-air-command.com/missiles/Images/0-missile-home.gif
 http://www.strategic-air-command.com/missiles/00-missile-home.htm
 # http://gaming.trekcore.com/starfleetcommand3/ships/defiant.jpg
 http://gaming.trekcore.com/starfleetcommand3/ships.html
+FederationDefiant01Texture.png
 # http://www.ex-astris-scientia.org/scans/factfiles/galor-top.jpg
 http://www.ex-astris-scientia.org/scans/cardassians1.htm
+CardassianGalor01Texture.png
 # http://www.ex-astris-scientia.org/scans/factfiles/ferengi-marauder-top.jpg
 http://www.ex-astris-scientia.org/scans/ferengi1.htm
+FerengiD'Kora01Texture.png
 # http://www.ex-astris-scientia.org/scans/eaves/valdore-views.jpg
 http://www.ex-astris-scientia.org/scans/romulans1.htm
+RomulanValdore01Texture.png
 # http://www.ex-astris-scientia.org/scans/dreadnought.jpg
 http://www.ex-astris-scientia.org/scans/cardassians1.htm
+CardassianDreadNoughtTexture.png
 # http://images3.wikia.nocookie.net/__cb20090420141203/memory-gamma/images/a/aa/Deltaflyer.jpg
 http://memory-gamma.wikia.com/wiki/Delta_Flyer_class
+DeltaFlyerTexture.png
 # http://www.ex-astris-scientia.org/scans/stmagazine/delta-dorsal-fore.jpg
 http://www.ex-astris-scientia.org/scans/delta_flyer.htm
 # http://gaming.trekcore.com/starfleetcommand3/ships/bop.jpg
 http://gaming.trekcore.com/starfleetcommand3/ships.html
 # http://www.shipschematics.net/startrek/images/federation/hospitalship_consolation_upg.jpg
-http://gaming.trekcore.com/starfleetcommand3/ships.html
+ConsolationHospitalshipTexture.png
 # http://gaming.trekcore.com/starfleetcommand3/ships/fedshuttle.jpg
 http://gaming.trekcore.com/starfleetcommand3/ships.html
+FederationShuttle01Texture.png
 # http://gaming.trekcore.com/starfleetcommand3/ships/romulanwarbird.jpg
 http://gaming.trekcore.com/starfleetcommand3/ships.html
+RomulanWarbirdTexture.png
 # http://www.madshipyard.com/images/Ships/Sheet_Starbase.jpg
 http://www.madshipyard.com/ships.htm
-SheetStarbase.png
-# milopscommandbase_kiva.jpg
+SheetStarbaseTexture.png
+# http://www.shipschematics.net/startrek/images/federation/milopscommandbase_kiva.jpg
 http://www.shipschematics.net/startrek/federation_data.php?filter=All
+Outpost01Texture.png
 # cargoship_nealson_var.jpg
 http://www.shipschematics.net/startrek/images/federation/cargoship_nealson_var.jpg
 http://www.shipschematics.net/startrek/federation_data.php?filter=All
@@ -91,11 +114,11 @@ Cargoship
 # http://apod.nasa.gov/apod/image/1102/hyperion3_cassini_1024.jpg
 http://nataliayanchak.com/2011/02/28/beautiful-beat-up-piece-of-space-rock/
 Rock02Texture.png
-# heavycruiser_enterprise.jpg
+# http://www.shipschematics.net/startrek/images/federation/heavycruiser_enterprise.jpg
 http://www.shipschematics.net/startrek/federation_data.php?filter=Search
 EnterpriseTexture.png
-# battlecruiser_warbird_nu.jpg
-http://www.shipschematics.net/startrek/klingon_data.php?filter=Scout
+# http://www.madshipyard.com/ships.htm
+http://www.shipschematics.net/startrek/images/klingon/battlecruiser_warbird_nu.jpg
 KlingonWarbirdTexture.png
 scout_raptor.jpg
 scout_birdofprey.jpg
@@ -116,10 +139,12 @@ http://trekmovie.com/2009/02/01/star-trek-super-bowl-commercial-officially-onlin
 http://www.trekunited.com/community/index.php?showtopic=18409
 # http://www.reconnections.net/vortex.gif
 http://www.reconnections.net/trans_portals1.htm
+Effect_Vortex01.png
 # http://0.s3.envato.com/files/1263996/flashing590NEW.jpg
 http://videohive.net/item/5-realistic-camera-flash-bulb-w-paparazzi-flashes/134538
 # http://preview.turbosquid.com/Preview/Content_2009_07_14__04_06_24/Shockwave_preview.tga8d16c82d-4b0a-4332-985f-49cd4ad7f931Large.jpg
 http://www.turbosquid.com/FullPreview/Index.cfm/ID/313373
+Effect_ShockWaveTexture.png
 # Template_Effect_PhaserSparks.prefab
 unity particle package Sparks.prefab
 # 防護罩 USS_Voyager_shields_the_Equinox.jpg
@@ -129,19 +154,27 @@ http://en.memory-alpha.org/wiki/Category:Memory_Alpha_images_%28Nova_class_stars
 Effect_Shield_Front01_Texture.png
 # Torp.jpg
 http://database.obsidianfleet.net/wiki/index.php?title=Why_Do_Torpedoes_Glow
-PhotonTorpedoEffectTexture.png
+Effect_PhotonTorpedo.png
 # http://images2.wikia.nocookie.net/__cb20080823022141/memoryalpha/en/images/0/06/IKS_Rotarran_fires_on_Jem%27Hadar_attack_ship.jpg
 http://en.memory-alpha.org/wiki/Disruptor
 DisruptorCannonTexture.png
 
 h2. 聲音
 
-# color of noise 2.mp3
-https://soundcloud.com/templarjer/color-of-noise-1
-# BattleStarCannon
+# Star Trek TNG Booby Trap - Unused Musical Cue (Human Factor).ogg
+http://www.youtube.com/watch?v=PTZuHGM6xCE
+# Star Trek Sound Effects - Red Alert Klaxon.ogg
+http://www.youtube.com/watch?v=7J-y2rFfny8
+# Star Trek Sound Effects - Phaser Bank.ogg
+http://www.youtube.com/watch?v=dwKCesaiY-E
+# computerbeep_17.ogg
+http://trekcore.com/audio/
+# alert12.ogg
+http://trekcore.com/audio/
+# BattleStarCannon01.ogg
 http://soundbible.com/476-Bomb-2.html
 Bomb 2-SoundBible.com-953367492.wav
-# ViperCannon.ogg
+# ViperCannon01.ogg
 http://www.youtube.com/watch?v=kQXUw6EKy6M
 http://en.board.bigpoint.com/bsgo/archive/index.php/t-282808.html
 Laser_Machine_Gun-Mike_Koenig-1194129298.wav
@@ -149,7 +182,9 @@ http://soundbible.com/1774-Laser-Machine-Gun.html
 # Battlestar Galactica - Aqua Vitae [Balanced Audio].mp3
 http://www.youtube.com/watch?v=nNzUzUigCX0
 # qflash.mp3 JumpFlash.ogg
-tos_space_wind.mp3 Vortex.ogg
+http://trekcore.com/audio/
+# tos_space_wind.mp3 
+Vortex.ogg
 http://trekcore.com/audio/
 # http://soundbible.com/tags-explosion.html
 Flashbang.ogg
@@ -158,9 +193,10 @@ http://trekcore.com/audio/
 ReloadComplete.ogg
 # klingon_torpedo_clean.mp3
 http://trekcore.com/audio/
-DisruptorCannon.ogg
+Audio_DisruptorCannon.ogg
 # incomingtransmission_clean.mp3
 http://trekcore.com/audio/
+incomingtransmission_clean.ogg
 # Star Trek - Romulan Ale, Captain
 https://www.youtube.com/watch?v=r53ox6DhyC0
 # Bethel LIVE "I need You more" Kim Walker (Official Music Video) 
@@ -182,9 +218,12 @@ https://www.youtube.com/watch?v=3PDY7qtTsVw
 https://www.youtube.com/watch?v=utYyyGnKKQc&feature=related
 # tng_tractor_clean.mp3
 http://www.trekcore.com/audio/
+TractorBeam.ogg
 # EpisGen1.mp3
 http://gaming.trekcore.com/bridgecommander/audio.html
 SelectSceneBackgroundMusic.ogg
+# Episode6.ogg
+http://gaming.trekcore.com/bridgecommander/audio.html
 # Episode7.mp3
 http://gaming.trekcore.com/bridgecommander/audio.html
 # 06-TheseAreTheVoyages.mp3
@@ -196,12 +235,15 @@ h2. 介面
 http://gregrickaby.com/2012/03/how-to-use-github.html
 # http://images.tribe.net/tribe/upload/photo/036/142/036142e1-423d-4bc6-8668-0cbdbf75195d
 http://people.tribe.net/cush/photos/036142e1-423d-4bc6-8668-0cbdbf75195d
+SelectShip_EnterpiseE.png
 # http://2.bp.blogspot.com/_AMKFifiDIZI/TF7ckhNrrII/AAAAAAAAD8k/LW9o3OyzwYQ/s1600/delta_flyer_1024.jpg
 http://aqu-transmission.blogspot.tw/2010/08/top-5-mis-naves-favoritas-de-ciencia.html
+SelectShip_DeltaFlyer.png
 # http://www.albatani.cz/images/store/wallpapers/wallpaper_032.jpg
 http://www.albatani.cz/root/store/wallpapers.php3
 # http://farm3.staticflickr.com/2525/3864887797_98afe6029b_z.jpg?zz=1
 http://www.flickr.com/photos/kennetzel/3864887797/
+SelectShip_EnterpiseD.png
 # http://www.trekcore.com/linktous/link2.jpg
 http://www.trekcore.com/linktous/
 # http://images3.wikia.nocookie.net/__cb20090326204457/generationfleet/images/6/6e/BorgLogo.jpg
@@ -210,8 +252,10 @@ http://generationfleet.wikia.com/wiki/Borg
 http://www.goodguycomics.com/servlet/the-2258/Star-Trek-Borg-Logo/Detail
 # http://belleofthecarnival.files.wordpress.com/2011/10/question-mark.jpg
 http://belleofthecarnival.com/2011/10/02/one-question/
+Mode_Challenge.png
 # http://www.timothyhallinan.com/blog/wp-content/uploads/2011/01/old-book.jpg
 http://www.timothyhallinan.com/blog/?p=3090
+Mode_Story.png
 # http://3.bp.blogspot.com/-J8iXNtONNMQ/UCNDkTr_gUI/AAAAAAAAAuI/OetlCmkFnWI/s1600/OldBook.jpg
 http://noveldtales.blogspot.tw/2012/08/fire-breath-is-must.html
 # http://dvgrabgui.sourceforge.net/en/pict/drapeau_en.png
@@ -228,10 +272,12 @@ http://www.wallpapervortex.com/wallpaper-19508_star_trek_star_trek_screen_panel.
 http://stexpanded.wikia.com/wiki/File:Logo_Ferengi.png
 # http://inspiredliving.tv/wp-content/uploads/2012/10/friend_or_foe.jpg
 http://inspiredliving.tv/2012/10/passion-friend-or-foe-you-decide/
+GUI_SelectScene_Level08_AlliesorFoes.png
 # http://us.cdn2.123rf.com/168nwm/rclassenlayouts/rclassenlayouts1208/rclassenlayouts120800027/15313152-safety-signs-warning-triangle-sign-vector-pictogram-bgv-a8-icon-bomb-explosion-tnt.jpg
 http://www.123rf.com/clipart-vector/tnt.html
 # http://blog.timesunion.com/opinion/files/2011/12/1228_WVnukes.jpg
 http://blog.timesunion.com/opinion/nuclear-strategy-a-cold-war-relic/16910/nuclear-bomb-2/
+GUI_SelectScene_Level07_Warhead.png
 # http://www.ex-astris-scientia.org/inconsistencies/cardassian_emblem.htm
 # http://home.comcast.net/~ststcsolda/other/cardassia/cardassia_symbol_small.jpg
 http://home.comcast.net/~ststcsolda/other/cardassia/nor/nor.html
@@ -251,10 +297,12 @@ http://www.iconfinder.com/icondetails/34241/128/antivirus_blue_protection_shield
 http://rathersplendid.net/home/pure-css-icons
 # http://members.shaw.ca/kamloopscanadians/Images%20new/Blue%20circle.png
 http://members.shaw.ca/kamloopscanadians/canadaday.htm
+Scene_ChooseLevelCircle.png
 # http://bytescout.com/files/images/examples/bytescoutpdf/circle.png
 http://bytescout.com/products/developer/pdfsdk/bytescoutpdf_drawing_circle.html
 # http://fc08.deviantart.net/fs70/f/2010/262/6/a/space_map_by_yannuk-d2z15k1.png
 http://yannuk.deviantart.com/art/Space-Map-179772769
+Scene_SelectLevelBackgroundTexture.png
 # http://www.animatedtrek.com/Art/Known_Space.jpg
 http://www.animatedtrek.com/canon.htm
 # http://upload.wikimedia.org/wikipedia/commons/2/26/Star_Trek_map.svg
@@ -267,10 +315,12 @@ http://www.sttff.net/AST_MAP.html
 http://www.chartgeek.com/star-trek-map/
 # http://desingarts.files.wordpress.com/2010/04/cool-web-buttons.jpg
 http://desingarts.wordpress.com/tag/button/
+Button_ToTheMission.png
 # http://peterdarling.typepad.com/photos/uncategorized/2008/01/17/red_button.jpg
 http://peterdarling.typepad.com/business_development/2008/01/bad-client-serv.html
 # http://vector.us/files/images/1/3/133744/wrong_cross_clip_art.jpg
 http://vector.us/browse/133744/wrong_cross_clip_art
+GUI_Destination_Forbidden.png
 # http://vector.us/files/images/1/7/178918/red_question_mark_circle_clip_art.jpg
 http://vector.us/browse/178918/red_question_mark_circle_clip_art
 # http://whatdaddysees.files.wordpress.com/2012/02/warning-sign1.png
@@ -282,6 +332,7 @@ http://www.jean.jp/en/m-litter/matter01.html
 GUI_SelectScene_Level06_AmbushInTrash.png
 # New.gif
 http://nl.wikipedia.org/wiki/Bestand:New.gif
+New.png
 # http://www.yourprops.com/movieprops/default/4a5d3db9a5656/Star-Trek-The-Next-Generation.jpg
 http://www.msfn.org/board/topic/155290-windows-8-deeper-impressions/page__st__880
 GUI_Selection.png
@@ -298,7 +349,6 @@ http://geektyrant.com/news/tag/gangnam-style
 GUI_SelectScene_Level02_Klingon'sFury.png
 # space_wallpaper_141.jpg
 http://thetrashjuice.com/category/space-disco/
-Scene_SelectLevelBackgroundTexture.png
 # star-trek_nemesis_com.jpg
 http://funny-pictures.feedio.net/communicator-badge-why-no-tng-star-trek-online-forums/shadowdalecreations.com*star-trek_nemesis_com.jpg/
 Minimap_Unit_Federation.png
@@ -313,30 +363,38 @@ http://web.hallym.ac.kr/~physics/course/a2u/planet/asteroid.htm
 GUI_SelectScene_Level03_EscoreVessel.png
 # http://www.armaghplanet.com/blog/wp-content/uploads/2010/10/image-of-nebula-NGC-2467.jpg
 http://www.armaghplanet.com/blog/what-would-you-see-flying-through-a-nebula.html
+GUI_SelectScene_Level04_ThroughTheNebula.png
 # http://www.unspeakable.org/gallery/var/resizes/wallpapers/Abstract-Art/Abstract-Emblems-Symbols/normal_Balsavor-Star-Trek-Romulan-Emblem-1680x1050.jpg?m=1323336684
 http://www.unspeakable.org/gallery/wallpapers/Abstract-Art/Abstract-Emblems-Symbols/normal_Balsavor-Star-Trek-Romulan-Emblem-1680x1050
 Minimap_Unit_RomulanEmpireTexture.png
 # http://www.raymondfrank.com/images/Sheriff_Horse4.jpg
 http://www.raymondfrank.com/gallery.html
-GUI_SelectScene_Level05_ProtectTradeLine.png
+GUI_SelectScene_Level05_ProtectTheTradeLine.png
 
 h2. BattleStar Galactica
 
 # http://static.guim.co.uk/sys-images/Arts/Arts_/Pictures/2009/1/27/1233083815413/Commander-William-Adama-001.jpg
 http://www.guardian.co.uk/culture/tvandradioblog/2009/jan/27/battlestar-galactica-episode14-review
+Conversation_WilliamAdama.png
 # http://i75.photobucket.com/albums/i304/coexist_love/reference%20images/Nelenac.jpg
 http://coexist-love.deviantart.com/art/Admiral-Helena-Cain-62650673
+Conversation_HelenaCain.png
 # http://clothhabit.com/wp-content/uploads/2011/04/number-6-battlestar-galactica.jpg
 http://clothhabit.com/2011/04/the-number-6-dress/
+Conversation_Number6.png
 # http://www.shipschematics.net/bsg/images/bsg_logo.gif
 http://www.shipschematics.net/bsg/index.php
 # http://www.thinkhero.com/wp-content/uploads/2011/02/BSG-Online.png
 http://en.board.bigpoint.com/bsgo/showthread.php?p=1766897
 # http://www.shipschematics.net/bsg/images/colonial/battlestar_galactica.jpg
 http://www.shipschematics.net/bsg/bsg_data.php?filter=ColCap
+ColonyBattlestar01Texture.png
 # http://www.shipschematics.net/bsg/images/colonial/fighter_viper_mk2.jpg
 http://www.shipschematics.net/bsg/bsg_data.php?filter=ColSm
+ColonyViper01Texture.png
 # http://www.shipschematics.net/bsg/images/cylon/basestar_cylon_mk2.jpg
 http://www.shipschematics.net/bsg/bsg_data.php?filter=CylCap
+CylonBaseship01Texture.png
 # http://www.shipschematics.net/bsg/images/cylon/raider_cylon_mk2_advanced.jpg
 http://www.shipschematics.net/bsg/bsg_data.php?filter=CylSm
+CylonRaider01Texture.png
