@@ -2,11 +2,9 @@
 
 h1. Kobayashi Maru Commander Open Source Project Wiki
 
-
 h1. 重要連結
 
-# KobayashiMaruCommander 目前釋出版本 http://kobayashi.gadgetapp.net/
-# KobayashiMaruCommander 1.0測試版本 http://kobayashi.gadgetapp.net/KobayashiMaruCommander_v1_0alpha.html
+# KobayashiMaruCommander 目前釋出版本(v1.0) http://kobayashi.gadgetapp.net/
 # Kobayashi Maru Commander Open Source Project: 
 ## project home: https://github.com/NDark/KobayashiMaruCommanderOS
 ## Git clone: https://github.com/NDark/KobayashiMaruCommanderOS.git
@@ -17,12 +15,12 @@ h1. 如何閱讀
 # 如果你是小林丸指揮官的開發者，請參考 
 ## 本頁面的 準備工作清單 
 ## 本頁面的 未來工作備註或需討論事項
-## [[概念與討論|Concept]]
+## [[概念與討論|Concept]] Concept
 # 如果你想要知道小林丸指揮官的各項運作，請參考
-## [[設計與內容|Design]]
-## [[功能清單|Script]]
+## [[設計與內容|Design]] Design
+## [[功能清單|Script]] Script
 # 如果你想查閱小林丸指揮官各版本的釋出，請參考
-## [[版本與更新|VersionAndUpdate]]
+## [[版本與更新|VersionAndUpdate]] VersionAndUpdate
 
 h1. 準備工作清單
 
@@ -37,43 +35,50 @@ h1. 準備工作清單
 # 製作時間調整的介面 (reported)
 # 注意敵人是否為零的判斷是否需要因為SideName而修正 (reported)
 
-h1. [[概念與討論|Concept]]
+h1. [[概念與討論|Concept]] Concept
 
-[[緣起與作者的話|Author]]
+[[緣起與作者的話|Author]] Author
 
-h1. [[參考資料|Reference]]
+h1. [[參考資料|Reference]] Reference
 
-h2. [[資源取得的來源|ResourceLog]]
+h2. [[資源取得的來源|ResourceLog]]  ResourceLog
 
-[[資源取得網站清單|ResourceLocation]]
+[[資源取得網站清單|ResourceLocation]] ResourceLocation
 
 
 
-h1. [[設計與內容|Design]]
+h1. [[設計與內容|Design]] Design
 
-h1. [[功能清單|Script]]
+h1. [[功能清單|Script]] Script
 
-# [[主更新|MainUpdate.cs]]
-# [[功能清單GUI|ScriptGUI]]
-## [[Conversation System 對話系統|ConversationSystem]]
-# [[關卡讀檔|LevelGenerator.cs]]
-# [[功能清單AI|ScriptAI]]
-# [[單位的資料結構|UnitData.cs]]
-# [[主角控制|MainCharacterController.cs]]
-# [[單位的描準系統|UnitSelectionSystem]]
-# [[UsualEvent事件|UsualEvent]]
+# [[主更新|MainUpdate.cs]] MainUpdate.cs
+# [[功能清單GUI|ScriptGUI]] ScriptGUI
+## [[Conversation System 對話系統|ConversationSystem]] ConversationSystem
+# [[關卡讀檔|LevelGenerator.cs]] LevelGenerator.cs
+# [[功能清單AI|ScriptAI]] ScriptAI
+# [[單位的資料結構|UnitData.cs]] UnitData.cs
+# [[主角控制|MainCharacterController.cs]] MainCharacterController.cs
+# [[單位的描準系統|UnitSelectionSystem]] UnitSelectionSystem
+# [[UsualEvent事件|UsualEvent]] UsualEvent
+
+
 
 h1. 已完成工作紀錄
 
-[[開發日誌|DevelopmentLog]]
+[[開發日誌|DevelopmentLog]] DevelopmentLog
 
 最近已經完成（未整理）的工作紀錄
+
 
 
 h1. 未來工作備註或需討論事項
 
 本頁面說明長期（現在沒人認領）的工作
 
-h1. [[版本與更新|VersionAndUpdate]]
+h1. [[版本與更新|VersionAndUpdate]] VersionAndUpdate
 
-[[開發日誌|DevelopmentLog]]
+[[開發日誌|DevelopmentLog]] DevelopmentLog
+
+
+
+
