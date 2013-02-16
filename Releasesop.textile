@@ -1,4 +1,4 @@
-[[版本與更新|VersionandUpdate]]
+[[版本與更新|VersionandUpdate]] VersionandUpdate
 
 h1. 發布注意事項
 
@@ -15,6 +15,7 @@ h1. 發布注意事項
 # 測試是否正常
 # 製作ScreenShot
 # 發布 facebook screen shot
+# 製作branch
 # 壓縮pc版並上傳google doc 上傳svn
 # 切換為web版資源讀取方式
 # 製作Web版
@@ -39,4 +40,5 @@ h1. 發布注意事項
 # 發布 開發者的話
 ## PTT
 ## Facebook
+
 
