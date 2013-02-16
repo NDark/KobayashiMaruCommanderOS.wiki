@@ -15,12 +15,12 @@ h1. Kobayashi Maru Commander 小林丸指揮官 v1.0 開發日誌
 # 光炮持續檢查及傷害 20120110
 # 整理程式碼與文件 20130111 (2hours) 20130112 20130113 20130114 (2hours)
 # 調整 將警告時間頁面拉長 20130114
-# 重構 對話系統的簡化 [[Conversation System 對話系統]] 20130115 (2hour)
+# 重構 對話系統的簡化 [[Conversation System 對話系統|ConversationSystem]] 20130115 (2hour)
 # 重構 ShowGUITexture 20130115 (2hour)
 # 重構 將事件切成條件與執行兩塊部份 20130115 (2hour) 20130116 (2hour) 20130117 (2hour)
 ## 重構 VictoryCondition
 ## 重構 UsualEvent
-# 製作推移的文件 [[單位的移動與推動]] 20130118 (4hour)
+# 製作推移的文件 [[單位的移動與推動|UnitMovementAndPush]] 20130118 (4hour)
 # 修正 滑鼠移動點選目標應該先移動再出現的錯誤 20130118 (4hour)
 # 重構 ConditionEvent 加上 多重條件 20130118 (4hour)
 # 調整 第九關的事件，讓銀河號被摧毀時AI及事件運作正常。 20130119 (6hour)
