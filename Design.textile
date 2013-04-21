@@ -51,11 +51,17 @@ h3. 資訊頁面群的跳躍
 ## LevelGenerator.cs 設定最終跳躍場景名稱
 ## VictoryEventManager.cs 設定最終跳躍場景名稱
 
+h1. 系統概論
+
+
+
 h1. 戰鬥場景概論
 
 # 戰鬥場景大致上由LevelGenerator發動，負責將關卡讀入。
 # 然後依照GlobalSingleton上面掛載的各項管理器讓戰場運動起來。
 # 主角船目前是物件名稱為MainCharacter的物件。其prefab相較於其他的船艦有稍稍不同，UnitDataGUI的圖片也不同。
+
+h2. [[戰鬥場景系統簡介|SystemArchitecture]]
 
 h1. 素材
 
