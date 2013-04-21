@@ -37,5 +37,13 @@ h2. 管理器簡述
 # Message Queue Manager 訊息系統管理器
 # Reload Completeness Animator 填充完成動畫管理器
 
+h2. 單位身上的功能
+
+# Unit Data 單位資料 [[單位的資料結構|Unitdata.cs]]
+# Unit Damage System 傷害及傷害動畫系統 [[單位的被傷害系統|Script#--unitdamagesystem]]
+# Unit Weapon System 武器及攻擊動畫系統 [[單位的武器系統|Script#--unitweaponsystem]]
+# Unit Sensor System 周圍單位感測系統 [[單位感測系統|Script#unitsensorsystem-]]
+# GUI_Unit_Update 單位血量更新器 [[單位的武器系統|Scriptgui#gui_unit_updatecs-gui]]
+# Unit Selection System 瞄準系統(目前僅有玩家單位有) [[單位的瞄準系統|Unitselectionsystem]]
 
 
