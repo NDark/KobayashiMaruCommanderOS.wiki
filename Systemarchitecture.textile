@@ -9,4 +9,17 @@ h2. 說明
 h2. 概觀
 
 # 戰鬥場景內會出現的物件主要分為兩大類：管理器(Singleton/Manager)與單位（Unit）。
-# 管理器中主要是由Level Generator
+# 管理器中主要是由Level Generator發動，負責將關卡讀入，產生單位。
+# 然後依照GlobalSingleton或其他必要物件掛載的各項管理器讓戰場運動起來。
+# 單位與各管理器進行互動及運作。
+
+h2. 管理器簡述
+
+# Level Generator [[關卡讀檔|LevelGenerator.cs]]
+負責讀入必要參數檔，關卡（包含關卡事件），及產生單位。
+# Mian Update [[主更新|Mainupdate.cs]]
+主更新，主要負責船隻的運動與檢查生存，依據船隻的速度資訊來移動各單位。
+# Enemy Generator [[Script#--enemygenerator]]
+負責依照時間條件產生關卡讀取結束後的單位
+
+
