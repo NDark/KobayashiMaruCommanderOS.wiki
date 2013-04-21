@@ -9,7 +9,7 @@ h2. 說明
 h2. 概觀
 
 # 戰鬥場景內會出現的物件主要分為兩大類：管理器(Singleton/Manager)與單位（Unit）。如圖
-DOC/SystemArchitecture/20130421 Singletons-1.jpg
+!DOC/SystemArchitecture/20130421 Singletons-1.jpg!
 # 管理器中主要是由Level Generator發動，負責將關卡讀入，產生單位。
 # 然後依照GlobalSingleton或其他必要物件掛載的各項管理器讓戰場運動起來。
 # 單位與各管理器進行互動及運作。
