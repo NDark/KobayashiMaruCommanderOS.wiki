@@ -19,7 +19,12 @@ h2. 管理器簡述
 負責讀入必要參數檔，關卡（包含關卡事件），及產生單位。
 # Mian Update [[主更新|Mainupdate.cs]]
 主更新，主要負責船隻的運動與檢查生存，依據船隻的速度資訊來移動各單位。
-# Enemy Generator [[Script#--enemygenerator]]
+# Enemy Generator [[單位產生器|Script#--EnemyGenerator]]
 負責依照時間條件產生關卡讀取結束後的單位
+# Victory Event Manager [[勝利條件管理器|Script#victoryeventmanager]]
+負責檢查勝負條件，並切換勝負狀態觸發關閉各界面及管理器。
+# Usual Event Manager [[一般事件管理器|Script#usualeventmanager-]]
+負責檢查其他的事件，作用相對應的結果。
+# Initail Strs Manager [[語言管理器|Script#strsmanager-]]
 
 
