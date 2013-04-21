@@ -26,5 +26,16 @@ h2. 管理器簡述
 # Usual Event Manager [[一般事件管理器|Script#usualeventmanager-]]
 負責檢查其他的事件，作用相對應的結果。
 # Initail Strs Manager [[語言管理器|Script#strsmanager-]]
+負責讓各文字來取得目前語系的字串。
+# Battle Event Camera Manager 戰場攝影機管理
+# CameraFollowMainCharacter 跟隨主角攝影機運作
+# GUI Update 主介面更新
+# Unit Data GUI Animation 部件GUI更新
+# Energy Manipulator 能源介面管理器
+# Battle Score Manager 戰場結算介面管理器
+# Conversation Manager 對話系統管理器
+# Message Queue Manager 訊息系統管理器
+# Reload Completeness Animator 填充完成動畫管理器
+
 
 
