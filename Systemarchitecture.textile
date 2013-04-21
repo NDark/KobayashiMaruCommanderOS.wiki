@@ -1,3 +1,5 @@
+[[系統|Design]]
+
 h1. 戰鬥場景系統簡介 SystemArchitecture
 
 h2. 說明
