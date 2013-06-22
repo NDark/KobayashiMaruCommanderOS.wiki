@@ -23,6 +23,10 @@ h1. 如何閱讀
 # 如果你想查閱小林丸指揮官各版本的釋出，請參考
 ## [[版本與更新|VersionAndUpdate]] VersionAndUpdate
 
+h1. 最新消息（What's New）
+
+# [[標準參數Standard Parameter|StandardParameter]]
+
 h1. 開發工具
 
 本專案使用Unity 3.5.5 Free開發，若使用Unity 4.0版本會需要對專案做升級的動作。
