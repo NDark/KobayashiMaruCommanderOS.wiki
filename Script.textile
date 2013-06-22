@@ -478,7 +478,7 @@ h3. UnitDataStruct.cs
 
 UnitData會用的基本資料
 
-# StandardParameter 標準資料
+# [[標準資料|StandardParameter]]
 # ComponentStatus 部件的狀態
 # WeaponReloadStatus 武器填充的狀態
 # ComponentStatusColor::GetColor() 得到狀態相對應的顏色
