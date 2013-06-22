@@ -11,7 +11,7 @@ h2. 參考資料
 
 h2. 基本類別
 
-h3. StandardParameter
+h3. [[StandardParameter]]
 
 h3. UnitComponentData
 
