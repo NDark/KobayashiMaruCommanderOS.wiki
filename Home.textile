@@ -1,5 +1,3 @@
-[[設計與內容|Design]] Design
-
 {{toc}}
 
 h1. Kobayashi Maru Commander Open Source Project Wiki
