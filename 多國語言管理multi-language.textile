@@ -1,5 +1,5 @@
 [[設計與內容|Design]]
-[[功能清單|Scripts]]
+[[功能清單|Script]]
 
 h1. 多國語言管理Multi_Language
 
