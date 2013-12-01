@@ -245,3 +245,5 @@ h2. [[單位的移動與推動|UnitMoveAndPush]]
 h2. [[UsualEvent事件|UsualEvent]]
 
 h2. [[系統記錄及自動播放|SystemLogAndAutoPlay]]
+
+h2. [[多國語言管理]]
