@@ -34,3 +34,32 @@ h2. 語言項
 ## SimplifiedChinese 簡體中文
 ## TraditionalChinese 繁體中文
 ## Japanese 日語
+# 儲存目前的語言項目，系統中必須將目前的語言項目儲存在，請見初始化相關說明。
+## 系統中
+## 裝置中
+
+h2. 文字管理器
+
+# 讀入目前使用語言的文字檔案，轉為文字表格儲存。
+# 文字表格以Dictionary容器所儲存。
+# 由遊戲各處向文字管理器要求文字時，會傳入一個索引，由文字管理器依照索引回傳一個字串。
+# 本作中讀入文字檔案的路徑為 Resources/[Language]/Data/Strs.txt 。其中Resources為Unity指定路徑不需要傳入。
+## 若是英文語系其文字檔存放路徑是 Resources/English/Data/Strs.txt
+## 若是繁體中文其文字檔存放路徑是 Resources/TraditionalChinese/Data/Strs.txt
+# 文字檔案內容大致如下
+## 英文
+<pre>
+|1001|Kobayashi Maru Commander|
+|1002|Press To Enter|
+|1003|Kobayashi Maru Commander is a fan-based none-profit prototype|
+|1004|game project. I developped it from Sep. 2012 to Feb. 2013.|
+|1005|Enjoy and feel free to comment, and report bugs.|
+</pre>
+## 繁體中文
+<pre>
+|1001|小林丸指揮官|
+|1002|按鈕後進入|
+|1003|小林丸指揮官是一個無營利的同人原型遊戲。|
+|1004|開發自2012九月至2013二月。|
+|1005|歡迎回報任何臭蟲及意見。|
+</pre>
