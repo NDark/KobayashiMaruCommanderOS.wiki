@@ -246,4 +246,4 @@ h2. [[UsualEvent事件|UsualEvent]]
 
 h2. [[系統記錄及自動播放|SystemLogAndAutoPlay]]
 
-h2. [[多國語言管理Multi Language]]
+h2. [[多國語言管理|MultiLanguage]]
