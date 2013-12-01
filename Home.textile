@@ -25,12 +25,14 @@ h1. 如何閱讀
 
 h1. 最新消息（What's New）
 
+# [[多國語言管理Multi_Language]]
 # [[標準參數Standard Parameter|StandardParameter]]
 # [[讀取資料的切換器LoadDataToXML|LoadDataToXML]]
 
 h1. 開發工具
 
-本專案使用Unity 3.5.5 Free開發，若使用Unity 4.0版本會需要對專案做升級的動作。
+# -本專案使用Unity 3.5.5 Free開發，若使用Unity 4.0版本會需要對專案做升級的動作。-
+# 本專案已在2013 Oct. 22升級為Unity 4.2版。
 
 h1. 準備工作清單
 
