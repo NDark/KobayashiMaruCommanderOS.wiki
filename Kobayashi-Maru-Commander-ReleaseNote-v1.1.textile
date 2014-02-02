@@ -1,0 +1,59 @@
+[[開發日誌|DevelopmentLog]]
+
+{{toc}}
+
+h1. Kobayashi Maru Commander 小林丸指揮官 v1.1
+
+釋出版本(release version): v1.1
+軟體版本(software revision): r1087
+釋出日期(release date): 20140202
+
+h2. 最新消息( what's new )
+
+# v1.1
+## 新增無武器的Control Pannel圖片及運作方式，確保平板裝置能正確操作。
+## 修正除了windowswebplayer之外的開啟網頁方式，確保平板裝置網頁連結正常。
+## 修正multi attack時候滾輪切換武器的流程。
+## 修正測試關卡的敵人正確名稱。
+## 移除Control Pannel Active的腳本。
+# v1.0.1
+## 開啟OpenSourceProject的資訊頁面
+
+h2. 說明(description)
+
+# Kobayashi Maru Commander 小林丸指揮官是一個同時具備同人遊戲及原型遊戲角色的專案。在我工作與工作之間的空檔，我想藉此了解在Star Trek的背景下，有什麼元素可以讓一款星際射擊遊戲變得好玩。也就是說，即便拿掉Star Trek的皮，他依然是好玩的遊戲。( Kobayashi Maru Commander is a fan-based prototype game project. In the interval before my next job, I want to realize that what element will make a star-shooting game fun with Star Trek background. )
+# 在1.0版本釋出一年之後，終於有時間對行動版本優化。( After one year from the releasing of v1.0, I finally have time to modify user interface for mobile device. )
+# 本版本開發工時( the working hours of this version ): 
+自 20140130 至 20140202 共 10 小時　( 10 hours from 20140130 to 20140202 )
+
+h2. 主要更新內容(main update)
+
+# 臭蟲(bug)
+## 修正除了windowswebplayer之外的開啟網頁方式，確保平板裝置網頁連結正常。
+## 修正multi attack時候滾輪切換武器的流程。
+## 修正測試關卡的敵人正確名稱。
+# 新功能(new)
+## 新增無武器的Control Pannel圖片及運作方式，確保平板裝置能正確操作。
+# 調整(modify)
+## 移除Control Pannel Active的腳本。
+
+
+h2. 如何遊玩(how to play)
+
+# 網頁遊玩[瀏覽器需安裝Unity web player]
+( playing at web , installing Unity web player on your browser is required. ):
+http://kobayashi.gadgetapp.net
+
+h2. 聯絡方式(contact)
+
+# ndarkteng@gmail.com
+# 臉書社團(facebook group):  http://www.facebook.com/groups/151280021681743/
+
+h2. 作者背景(author)
+
+# NDark, a game designer, a software engineer, a zigzag puzzle player, a fencing learner, and a trekker。曾經擔任工研院的副工程師，鈊象科技的高級工程師，智鏡科技的資深工程師，目前是九龍尼亞高雄團隊的負責人。專長是遊戲設計，電腦圖學，軟體設計，以及專案管理。曾經參與製作的遊戲專案有
+## 民國無雙( Age of 1911, https://sites.google.com/site/kowloonia/ )
+## 小林丸指揮官( Kobayashi Maru Commander, http://kobayashi.gadgetapp.net/ )
+## 無敵風火輪(Funny Table, http://ft.igsgame.com/ )
+## 機甲英雄( Hero of Robots, http://herorobots.igsgame.com/ )
+## 霸三國志大戰( Sangokushi Taisen for Chinese series, http://sanguo.igsgame.com/ )
