@@ -36,7 +36,7 @@ h2. 說明
 
 h2. 架構圖
 
-!https://github.com/NDark/KobayashiMaruCommanderOS/blob/master/DOC/SystemArchitecture/KobayashiMaruCommander_ConversationSystem.jpg(ConversationSystem.jpg)!
+!https://raw.github.com/NDark/KobayashiMaruCommanderOS/master/DOC/SystemArchitecture/KobayashiMaruCommander_ConversationSystem.jpg(ConversationSystem.jpg)!
 
 h2. 參考資料
 
