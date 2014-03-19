@@ -8,6 +8,22 @@ h2. 下載 Download
 # Linux 32 bit(zip) "https://drive.google.com/file/d/0Bzo5ZsuJOW-8RFFUaVllZ0J0aTA/edit?usp=sharing":https://drive.google.com/file/d/0Bzo5ZsuJOW-8RFFUaVllZ0J0aTA/edit?usp=sharing
 # Android(apk) "https://drive.google.com/file/d/0Bzo5ZsuJOW-8bmVxZWxLMVNmX2M/edit?usp=sharing":https://drive.google.com/file/d/0Bzo5ZsuJOW-8bmVxZWxLMVNmX2M/edit?usp=sharing
 
+h2. Export to Linux Package
+
+# Use Unity for Mac/Windows , switch to Linux in PC of build setting, choose the correct 32/64 bits.
+# Download the whole directory to your local of Linux computer.
+# Execute the game by ./<Project> .
+
+h2. Export to Android Package 
+
+# It's much more complex than Linux
+# Follow the link "Android SDK Setup":https://docs.unity3d.com/Documentation/Manual/android-sdksetup.html
+# Download Android SDK. Uncompress it, you will find root(directory name is sdk) for SDK
+# Open Unity for Mac/Windows, set the root directory of SDK in preference of Unity.
+# Setup the bundle identifier in Player Settings , instead of default. check this link "Bundle Identifier has not been set up correctly":http://forum.mirax.com.tw/unity/viewtopic.php?f=154&t=988
+# Switch to Android of build setting. There is your android apk file.
+# Download the apk file using your android device.
+
 h2. Linux 開發者 For Linux developer
 
 # I found the Linux developers have poor resource with Unity:
@@ -16,3 +32,14 @@ h2. Linux 開發者 For Linux developer
 ## Unity said they have cross-platform to Linux(and Android), it means Mac/Windows Developers can build a specified package that Linux(and Android) player can play LOCALLY .
 # For Linux players, there is an another method to play the game exported by Unity. Use VM/Wine to execute a windows package of Unity Game.
 # For Linux developers ? Buy a Mac or Windows PC.
+
+
+
+h2. Reference
+
+# "How to run the exported game on ubuntu":http://answers.unity3d.com/questions/404131/how-to-run-the-exported-game-on-ubuntu.html
+# "Error While Loading Shared Libraries (libGLU.so.1)":http://askubuntu.com/questions/386281/error-while-loading-shared-libraries-libglu-so-1
+# "Thread: Unity 4 Linux Games!":http://forum.unity3d.com/threads/148540-Unity-4-Linux-Games!
+# "Thread: Android-Unable to build -Jdk Error-unable to find Jdk":http://forum.unity3d.com/threads/193318-Android-Unable-to-build-Jdk-Error-unable-to-find-Jdk
+# "Android SDK Setup":https://docs.unity3d.com/Documentation/Manual/android-sdksetup.html
+# "Bundle Identifier has not been set up correctly":http://forum.mirax.com.tw/unity/viewtopic.php?f=154&t=988
