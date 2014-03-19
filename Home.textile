@@ -25,7 +25,7 @@ h1. 如何閱讀
 
 h1. 最新消息（What's New）
 
-# [[嘗試發布到Linux與Android|ForLinuxAndAndroid]]
+# [[嘗試發布v1.1版到Linux與Android|v1.1ForLinuxAndAndroid]]
 # [[多國語言管理|MultiLanguage]]
 # [[標準參數Standard Parameter|StandardParameter]]
 # [[讀取資料的切換器LoadDataToXML|LoadDataToXML]]
