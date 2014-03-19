@@ -1,0 +1,10 @@
+[[Kobayashi Maru Commander 小林丸指揮官 v1.1|Kobayashi Maru Commander ReleaseNote v1.1]]
+
+h1. v1.1 for Linux and android
+
+h2. Download
+
+#
+
+h2. For developer
+
