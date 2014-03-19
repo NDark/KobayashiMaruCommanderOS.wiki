@@ -18,4 +18,4 @@ h1. [[開發日誌|DevelopmentLog]]
 [[KobayashiMaruCommander 小林丸指揮官 v0.6.0|KobayashiMaruCommander ReleaseNote v0.6.0]]
 [[Kobayashi Maru Commander 小林丸指揮官 v0.9|Kobayashi Maru Commander ReleaseNote v0.9]]
 [[Kobayashi Maru Commander 小林丸指揮官 v1.0|Kobayashi Maru Commander ReleaseNote v1.0]]
-
+[[Kobayashi Maru Commander 小林丸指揮官 v1.1|Kobayashi Maru Commander ReleaseNote v1.1]]
