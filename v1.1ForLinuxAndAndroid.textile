@@ -12,7 +12,7 @@ h2. 如何輸出到Linux平台 Export to Linux Package
 
 # Use Unity for Mac/Windows , switch to Linux in PC of build setting, choose the correct 32/64 bits.
 # Download the whole directory to your local of Linux computer.
-# Execute the game by ./<Project> .
+# Execute the game by ./＜Project＞ .
 
 h2. 如何輸出到Android平台 Export to Android Package 
 
