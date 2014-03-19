@@ -8,13 +8,13 @@ h2. 下載 Download
 # Linux 32 bit(zip) "https://drive.google.com/file/d/0Bzo5ZsuJOW-8RFFUaVllZ0J0aTA/edit?usp=sharing":https://drive.google.com/file/d/0Bzo5ZsuJOW-8RFFUaVllZ0J0aTA/edit?usp=sharing
 # Android(apk) "https://drive.google.com/file/d/0Bzo5ZsuJOW-8bmVxZWxLMVNmX2M/edit?usp=sharing":https://drive.google.com/file/d/0Bzo5ZsuJOW-8bmVxZWxLMVNmX2M/edit?usp=sharing
 
-h2. Export to Linux Package
+h2. 如何輸出到Linux平台 Export to Linux Package
 
 # Use Unity for Mac/Windows , switch to Linux in PC of build setting, choose the correct 32/64 bits.
 # Download the whole directory to your local of Linux computer.
 # Execute the game by ./<Project> .
 
-h2. Export to Android Package 
+h2. 如何輸出到Android平台 Export to Android Package 
 
 # It's much more complex than Linux
 # Follow the link "Android SDK Setup":https://docs.unity3d.com/Documentation/Manual/android-sdksetup.html
@@ -24,12 +24,12 @@ h2. Export to Android Package
 # Switch to Android of build setting. There is your android apk file.
 # Download the apk file using your android device.
 
-h2. Linux 開發者 For Linux developer
+h2. 對於 Linux 開發者 For Linux developer
 
 # I found the Linux developers have poor resource with Unity:
 ## Unity Web Player is only for Mac / Windows.
 ## Unity Editor is only for Mac / Windows.
-## Unity said they have cross-platform to Linux(and Android), it means Mac/Windows Developers can build a specified package that Linux(and Android) player can play LOCALLY .
+## Unity said they have cross-platform to Linux(and Android), it means Mac/Windows Developers can build a specified package and share to Linux(and Android) player.
 # For Linux players, there is an another method to play the game exported by Unity. Use VM/Wine to execute a windows package of Unity Game.
 # For Linux developers ? Buy a Mac or Windows PC.
 
