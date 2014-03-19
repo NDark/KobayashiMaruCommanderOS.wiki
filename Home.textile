@@ -4,7 +4,8 @@ h1. Kobayashi Maru Commander Open Source Project Wiki
 
 h1. 重要連結
 
-# KobayashiMaruCommander 目前釋出版本(v1.0.1) http://kobayashi.gadgetapp.net/
+# KobayashiMaruCommander 目前釋出版本(v1.1) http://kobayashi.gadgetapp.net/
+# [[嘗試發布v1.1版到Linux與Android|v1.1ForLinuxAndAndroid]] / [[v1.1 For Linux And Android|v1.1ForLinuxAndAndroid]]
 # Facebook group: http://www.facebook.com/groups/151280021681743/
 # Kobayashi Maru Commander Open Source Project: 
 ## project home: https://github.com/NDark/KobayashiMaruCommanderOS
