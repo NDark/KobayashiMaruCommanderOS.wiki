@@ -10,7 +10,9 @@ h2. 下載 Download
 
 h2. Linux 開發者 For Linux developer
 
-# I found the Linux developer have poor resource with Unity:
+# I found the Linux developers have poor resource with Unity:
 ## Unity Web Player is only for Mac / Windows.
 ## Unity Editor is only for Mac / Windows.
-## Unity said they have cross-platform to Linux, it means Mac/Windows Developers can build a specified package that Linux player can play.
+## Unity said they have cross-platform to Linux(and Android), it means Mac/Windows Developers can build a specified package that Linux(and Android) player can play LOCALLY .
+# For Linux players, there is an another method to play the game exported by Unity. Use VM/Wine to execute a windows package of Unity Game.
+# For Linux developers ? Buy a Mac or Windows PC.
