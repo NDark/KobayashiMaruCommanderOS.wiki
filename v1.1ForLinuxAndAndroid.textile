@@ -1,12 +1,16 @@
 [[Kobayashi Maru Commander 小林丸指揮官 v1.1|Kobayashi Maru Commander ReleaseNote v1.1]]
 
-h1. v1.1 for Linux and android
+h1. 嘗試發布v1.1版到Linux與Andriod平台 v1.1 for Linux and android
 
-h2. Download
+h2. 下載 Download
 
 # Linux 64 bit(zip) "https://drive.google.com/file/d/0Bzo5ZsuJOW-8Q1NxN0J2WElIdUk/edit?usp=sharing":https://drive.google.com/file/d/0Bzo5ZsuJOW-8Q1NxN0J2WElIdUk/edit?usp=sharing
 # Linux 32 bit(zip) "https://drive.google.com/file/d/0Bzo5ZsuJOW-8RFFUaVllZ0J0aTA/edit?usp=sharing":https://drive.google.com/file/d/0Bzo5ZsuJOW-8RFFUaVllZ0J0aTA/edit?usp=sharing
 # Android(apk) "https://drive.google.com/file/d/0Bzo5ZsuJOW-8bmVxZWxLMVNmX2M/edit?usp=sharing":https://drive.google.com/file/d/0Bzo5ZsuJOW-8bmVxZWxLMVNmX2M/edit?usp=sharing
 
-h2. For developer
+h2. Linux 開發者 For Linux developer
 
+# I found the Linux developer have poor resource with Unity:
+## Unity Web Player is only for Mac / Windows.
+## Unity Editor is only for Mac / Windows.
+## Unity said they have cross-platform to Linux, it means Mac/Windows Developers can build a specified package that Linux player can play.
