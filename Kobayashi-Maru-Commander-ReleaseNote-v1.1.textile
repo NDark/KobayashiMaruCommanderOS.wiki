@@ -10,7 +10,7 @@ h1. Kobayashi Maru Commander 小林丸指揮官 v1.1
 
 h2. 最新消息( what's new )
 
-# [[嘗試發布v1.1版到Linux與Android|v1.1ForLinuxAndAndroid]]（We have Linux version and Android version for download, try this [[嘗試發布v1.1版到Linux與Android|v1.1ForLinuxAndAndroid]]。
+# [[嘗試發布v1.1版到Linux與Android|v1.1ForLinuxAndAndroid]]（We have Linux version and Android version for download, try this [[嘗試發布v1.1版到Linux與Android|v1.1ForLinuxAndAndroid]]。）
 
 
 # Kobayashi Maru Commander 小林丸指揮官是一個同時具備同人遊戲及原型遊戲角色的專案。在我工作與工作之間的空檔，我想藉此了解在Star Trek的背景下，有什麼元素可以讓一款星際射擊遊戲變得好玩。也就是說，即便拿掉Star Trek的皮，他依然是好玩的遊戲。( Kobayashi Maru Commander is a fan-based prototype game project. In the interval before my next job, I want to realize that what element will make a star-shooting game fun with Star Trek background. )
