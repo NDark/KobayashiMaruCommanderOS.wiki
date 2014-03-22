@@ -12,6 +12,11 @@ h1. 重要連結
 ## Git clone: https://github.com/NDark/KobayashiMaruCommanderOS.git
 ## wiki: https://github.com/NDark/KobayashiMaruCommanderOS/wiki
 
+h2. ScreenShot
+
+!http://i.imgur.com/tusvbGj.jpg!
+!http://i.imgur.com/iv45WpS.jpg!
+
 h1. 如何閱讀
 
 # 如果你是小林丸指揮官的開發者，請參考 
