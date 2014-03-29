@@ -203,7 +203,9 @@ h2. 小地圖模組
 
 h1. 運作與重要功能
 
-h2. [[主更新|MainUpdate.cs]]
+h2. [[主更新|MainUpdate]]
+
+# [[MainUpdate.cs|MainUpdate.cs]]
 
 h2. [[主角控制|MainCharacterController.cs]]
 
