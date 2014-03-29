@@ -21,6 +21,13 @@ h3. Update()
 # CheckUnitAlive() 檢查船隻存活與否
 # RemoveDeadUnit() 從m_UnitNamesList清單中移除那些不需要存活的船隻
 # UpdateSpeed() 更新速度
+## 首先取得標準速度
+## 呼叫 UnitData::CalculateAliveImpulseEngineEffectRatio()
+## 計算 正常運作的脈衝引擎貢獻的功效比例 = Sum( 存活的脈衝引擎功效值 * 能源配給比例 ) / 脈衝引擎的最大值總和
+## 標準速度 = 脈衝速度最大值 * 正常運作的脈衝引擎貢獻的功效比例
+## 取得 脈衝引擎節流閥比例ImpulseEngineRatio
+## 目前速度 = 標準速度 * 脈衝引擎節流閥比例
+## 更新移動時就依照目前速度來更新.
 # UpdatePosition() 更新移動位置
 ## 取得船隻脈衝速度現在值計算下一個移動位置
 ## 根據場景檢查可移動範圍
