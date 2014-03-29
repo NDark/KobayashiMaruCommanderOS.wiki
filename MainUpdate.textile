@@ -1,0 +1,11 @@
+
+h1. 主更新 MainUpdate
+
+h2. 參考資料
+
+# [[Mainupdate.cs]]
+
+h2. 內容
+
+# 小林丸指揮官的船艦移動主要透過 Mainupdate.cs 來運作
+# 
