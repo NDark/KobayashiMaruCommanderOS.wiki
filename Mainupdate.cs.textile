@@ -5,6 +5,7 @@ h1. 主更新
 h2. 參考script 
 
 # MainUpdate.cs
+# [[主更新|MainUpdate]]
 
 h2. 內容
 
