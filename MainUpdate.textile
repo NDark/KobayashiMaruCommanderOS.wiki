@@ -12,6 +12,8 @@ h2. 內容
 
 h2. 示意圖
 
+!http://i.imgur.com/WVA0Hqj.png!
+
 h2. 移動
 
 # 移動代表船艦本身的自發性移動。
