@@ -30,10 +30,7 @@ h1. 如何閱讀
 
 h1. 最新消息（What's New）
 
-# [[嘗試發布v1.1版到Linux與Android|v1.1ForLinuxAndAndroid]]
-# [[多國語言管理|MultiLanguage]]
-# [[標準參數Standard Parameter|StandardParameter]]
-# [[讀取資料的切換器LoadDataToXML|LoadDataToXML]]
+# 本專案已在2017 May. 30升級為Unity 5.5.2版。並釋出執行檔。
 
 h1. 開發工具
 
