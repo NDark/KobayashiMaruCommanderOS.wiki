@@ -13,9 +13,9 @@ h2. 最新消息( what's new )
 
 h2. 如何遊玩(how to play)
 
-# 網頁遊玩[瀏覽器需安裝Unity web player]
-( playing at web , installing Unity web player on your browser is required. ):
-http://kobayashi.gadgetapp.net
+# 網頁遊玩[瀏覽器需升級到支援 WebGL ]
+( playing at web with WebGL , upgrade your browser may be required. ):
+http://45.118.133.68/KMCommander
 # 下載壓縮檔( download from Google Doc to local ): https://drive.google.com/open?id=0B7kXgAPcvMWDQjdzRDJza3oxbFE
 
 h2. 聯絡方式(contact)
