@@ -4,10 +4,10 @@ h1. Kobayashi Maru Commander Open Source Project Wiki
 
 h1. 重要連結
 
-# KobayashiMaruCommander 目前釋出版本(v1.2) http://45.118.133.68/KMCommander/
-# Facebook group: http://www.facebook.com/groups/151280021681743/
+# KobayashiMaruCommander 目前釋出版本(v1.2) "http://45.118.133.68/KMCommander/":http://45.118.133.68/KMCommander/
+# Facebook group: "http://www.facebook.com/groups/151280021681743/":http://www.facebook.com/groups/151280021681743/
 # Kobayashi Maru Commander Open Source Project: 
-## project home: https://github.com/NDark/KobayashiMaruCommanderOS
+## project home: "https://github.com/NDark/KobayashiMaruCommanderOS":https://github.com/NDark/KobayashiMaruCommanderOS
 ## Git clone: https://github.com/NDark/KobayashiMaruCommanderOS.git
 ## wiki: https://github.com/NDark/KobayashiMaruCommanderOS/wiki
 
