@@ -251,7 +251,7 @@ h2. [[系統記錄及自動播放|SystemLogAndAutoPlay]]
 h2. [[多國語言管理|MultiLanguage]]
 
 h2. [[標準參數Standard Parameter|StandardParameter]]
-# [[讀取資料的切換器LoadDataToXML|LoadDataToXML]]
+
 h2. [[嘗試發布v1.1版到Linux與Android|v1.1ForLinuxAndAndroid]]
 
 
