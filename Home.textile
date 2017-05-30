@@ -4,8 +4,7 @@ h1. Kobayashi Maru Commander Open Source Project Wiki
 
 h1. 重要連結
 
-# KobayashiMaruCommander 目前釋出版本(v1.1) http://kobayashi.gadgetapp.net/
-# [[Linux與Android玩家請下載|v1.1ForLinuxAndAndroid]] / [[v1.1 For Linux And Android|v1.1ForLinuxAndAndroid]]
+# KobayashiMaruCommander 目前釋出版本(v1.2) http://kobayashi.gadgetapp.net/
 # Facebook group: http://www.facebook.com/groups/151280021681743/
 # Kobayashi Maru Commander Open Source Project: 
 ## project home: https://github.com/NDark/KobayashiMaruCommanderOS
@@ -39,7 +38,8 @@ h1. 最新消息（What's New）
 h1. 開發工具
 
 # -本專案使用Unity 3.5.5 Free開發，若使用Unity 4.0版本會需要對專案做升級的動作。-
-# 本專案已在2013 Oct. 22升級為Unity 4.2版。
+# -本專案已在2013 Oct. 22升級為Unity 4.2版。-
+# 本專案已在2017 May. 30升級為Unity 5.5.2版。
 
 h1. 準備工作清單
 
@@ -87,26 +87,6 @@ h1. 已完成工作紀錄
 [[開發日誌|DevelopmentLog]] DevelopmentLog
 
 最近已經完成（未整理）的工作紀錄
-
-
-# 小林丸OpenSource釋出計畫
-## 程式碼的授權 (done)
-## 製作Branch 20130216
-## 修改Branch上的素材 20130216
-## 開啟github的專案 (done)
-## 上傳專案GIT 20130216
-## 上傳文件 20130214 20130215 
-### 1.0 的開發日誌 20130216
-### resource log and resource location 20130216
-### 發布注意事項 20130216
-### Kobayashi Maru Commander Open Source Project Wiki 20130216
-### 功能清單 20130216
-### 參考資料 20130216
-### 概念與討論 20130216
-### 資源授權表 ResourceCopyrightTable 20130216
-## 製作小林丸指揮官OS的宣傳頁面 20130214
-# v1.0.1 釋出工作 (os頁面實裝) 20130216
-
 
 h1. 未來工作備註或需討論事項
 
