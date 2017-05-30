@@ -62,4 +62,7 @@ h2. Kobayashi Maru Commander 小林丸指揮官 v1.1
 # 自 20140130 至 20140202 共 10 小時
 # 釋出說明: [[Kobayashi Maru Commander 小林丸指揮官 v1.1|Kobayashi Maru Commander ReleaseNote v1.1]]
 
+h2. Kobayashi Maru Commander 小林丸指揮官 v1.2
+
+# 釋出說明: [[Kobayashi Maru Commander 小林丸指揮官 v1.2|Kobayashi Maru Commander ReleaseNote v1.2]]
 
