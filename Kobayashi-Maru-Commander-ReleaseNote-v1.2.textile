@@ -15,8 +15,10 @@ h2. 如何遊玩(how to play)
 
 # 網頁遊玩[瀏覽器需升級到支援 WebGL ]
 ( playing at web with WebGL , upgrade your browser may be required. ):
-http://45.118.133.68/KMCommander
-# 下載壓縮檔( download from Google Doc to local ): https://drive.google.com/open?id=0B7kXgAPcvMWDQjdzRDJza3oxbFE
+"http://45.118.133.68/KMCommander":http://45.118.133.68/KMCommander
+
+# 下載壓縮檔( download from Google Doc to local ): 
+"https://drive.google.com/open?id=0B7kXgAPcvMWDQjdzRDJza3oxbFE":https://drive.google.com/open?id=0B7kXgAPcvMWDQjdzRDJza3oxbFE
 
 h2. 聯絡方式(contact)
 
