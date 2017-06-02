@@ -31,4 +31,4 @@ h2. 聯絡方式(contact)
 
 h2. 作者背景(author)
 
-# NDark, a game designer, a software engineer, a zigzag puzzle player, a fencing learner, and a trekker。遊戲開發者。專長是遊戲設計，專案管理。
+# NDark, a game designer, a software engineer, a fencing learner, and a trekker。遊戲開發者。專長是遊戲設計，專案管理。
