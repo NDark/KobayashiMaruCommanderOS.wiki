@@ -80,16 +80,6 @@ h1. [[功能清單|Script]] Script
 
 
 
-h1. 已完成工作紀錄
-
-[[開發日誌|DevelopmentLog]] DevelopmentLog
-
-最近已經完成（未整理）的工作紀錄
-
-h1. 未來工作備註或需討論事項
-
-本頁面說明長期（現在沒人認領）的工作
-
 h1. [[版本與更新|VersionAndUpdate]] VersionAndUpdate
 
 [[開發日誌|DevelopmentLog]] DevelopmentLog
