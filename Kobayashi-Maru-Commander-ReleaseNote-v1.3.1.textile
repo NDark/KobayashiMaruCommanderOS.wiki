@@ -9,7 +9,7 @@ h1. Kobayashi Maru Commander 小林丸指揮官 v1.3.1
 
 h2. 最新消息( what's new )
 
-# 修正中文在 WebGL 版本無法顯示的錯誤. Fix Chinease font not displaying correctly on WebGL. 
+# 修正中文在 WebGL 版本無法顯示的錯誤. Fix Chinese font not displaying correctly on WebGL. 
 
 h2. 如何遊玩(how to play)
 
