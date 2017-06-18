@@ -70,3 +70,7 @@ h2. Kobayashi Maru Commander 小林丸指揮官 v1.3
 
 # 釋出說明: [[Kobayashi Maru Commander 小林丸指揮官 v1.3|Kobayashi Maru Commander ReleaseNote v1.3]]
 
+h2. Kobayashi Maru Commander 小林丸指揮官 v1.3.1
+
+# 釋出說明: [[Kobayashi Maru Commander 小林丸指揮官 v1.3.1|Kobayashi Maru Commander ReleaseNote v1.3.1]]
+
