@@ -4,7 +4,7 @@ h1. Kobayashi Maru Commander Open Source Project Wiki
 
 h1. 重要連結
 
-# KobayashiMaruCommander 目前釋出版本(v1.3.1) "http://45.118.133.68/KMCommander/":http://45.118.133.68/KMCommander/
+# KobayashiMaruCommander 目前釋出版本(v1.4.1) "http://45.118.133.68/KMCommander/":http://45.118.133.68/KMCommander/
 # Facebook group: "http://www.facebook.com/groups/151280021681743/":http://www.facebook.com/groups/151280021681743/
 # Kobayashi Maru Commander Open Source Project: 
 ## project home: "https://github.com/NDark/KobayashiMaruCommanderOS":https://github.com/NDark/KobayashiMaruCommanderOS
@@ -30,9 +30,7 @@ h1. 如何閱讀
 
 h1. 最新消息（What's New）
 
-# 本專案已在2017 May. 30升級為Unity 5.5.2版。並釋出執行檔。
-# 1.3.1 修正中文在 WebGL 版本無法顯示的錯誤. Fix Chinease font not displaying correctly on WebGL. 
-
+# 1.4.1 修改大量界面改為使用 uGUI. Change UI by using uGUI. 
 
 h1. 開發工具
 
@@ -42,7 +40,6 @@ h1. 開發工具
 
 h1. 準備工作清單
 
-# -中文字在 WebGL 上無法顯示- (done)
 # 第九關的結束黑洞時的攝影機對準到不正確的地方 (reported)
 # 第九關有出現突然停住現象 (reported)
 # 有機會在場景邊緣被推到外面卡住 (reported)
