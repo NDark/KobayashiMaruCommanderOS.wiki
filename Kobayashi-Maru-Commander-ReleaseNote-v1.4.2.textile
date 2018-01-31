@@ -15,7 +15,7 @@ h2. 如何遊玩(how to play)
 
 # 網頁遊玩[瀏覽器需升級到支援 WebGL ]
 ( Playing at web with WebGL , upgrade your browser may be required. ):
-"http://li1440-68.members.linode.com/KMCommander":http://45.118.133.68/KMCommander
+"http://li1440-68.members.linode.com/KMCommander":http://li1440-68.members.linode.com/KMCommander
 
 # 下載壓縮檔
 ( download from Google Doc to local ): 
