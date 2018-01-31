@@ -13,7 +13,7 @@ h1. 重要連結
 
 h2. ScreenShot
 
-!http://i.imgur.com/tusvbGj.jpg!
+!https://i.imgur.com/8RgB4sA.jpg!
 !https://i.imgur.com/ugWzq01.jpg!
 
 h1. 如何閱讀
