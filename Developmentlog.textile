@@ -82,4 +82,7 @@ h2. Kobayashi Maru Commander 小林丸指揮官 v1.4.2
 
 [[Kobayashi Maru Commander 小林丸指揮官 v1.4.2|Kobayashi Maru Commander ReleaseNote v1.4.2]]
 
+h2. Kobayashi Maru Commander 小林丸指揮官 v1.4.3
+
+Upgrade Unity version to 2017.
 
