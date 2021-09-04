@@ -24,4 +24,8 @@ h1. [[開發日誌|DevelopmentLog]]
 [[Kobayashi Maru Commander 小林丸指揮官 v1.3.1|Kobayashi Maru Commander ReleaseNote v1.3.1]]
 [[Kobayashi Maru Commander 小林丸指揮官 v1.4.1|Kobayashi Maru Commander ReleaseNote v1.4.1]]
 [[Kobayashi Maru Commander 小林丸指揮官 v1.4.2|Kobayashi Maru Commander ReleaseNote v1.4.2]]
-Kobayashi Maru Commander 小林丸指揮官 v1.4.3
+Kobayashi Maru Commander 小林丸指揮官 v1.4.3 : Upgrade Unity to 2017
+Kobayashi Maru Commander 小林丸指揮官 v1.4.4 : Upgrade ParticleEmitter to ParticleSystem
+Kobayashi Maru Commander 小林丸指揮官 v1.4.5 : Upgrade Unity to 2018, Fix some particle error, replace some ui textures, add keyboard mapping for panels switching.
+
+
