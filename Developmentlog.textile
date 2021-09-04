@@ -86,3 +86,15 @@ h2. Kobayashi Maru Commander 小林丸指揮官 v1.4.3
 
 Upgrade Unity version to 2017.
 
+h2. Kobayashi Maru Commander 小林丸指揮官 v1.4.4
+
+Upgrade ParticleEmitter to ParticleSystem
+
+h2. Kobayashi Maru Commander 小林丸指揮官 v1.4.5
+
+# Upgraded Unity to 2018.
+# Fixed some particle error. 
+# Replaced some ui textures.
+# Added keyboard mapping for panels switching.
+
+
