@@ -34,6 +34,9 @@ h1. 最新消息（What's New）
 
 # 1.4.2 修改更新界面. Update GUIs.
 # 1.4.3 Upgrade Unity version to 2017.
+# 1.4.4 Upgrade particle system
+# 1.4.5 Upgrade Unity version to 2018.
+# 1.4.7 Update textures for menus and buttons.
 
 h1. 開發工具
 
