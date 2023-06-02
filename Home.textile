@@ -4,7 +4,7 @@ h1. Kobayashi Maru Commander Open Source Project Wiki
 
 h1. 重要連結
 
-# KobayashiMaruCommander 目前釋出版本(v1.4.3) 
+# KobayashiMaruCommander 目前釋出版本(v1.4.7) 
 ## "http://li1440-68.members.linode.com/KMCommander/":http://li1440-68.members.linode.com/KMCommander/
 ## "https://ndark.itch.io/kmcommander":https://ndark.itch.io/kmcommander
 # Facebook group: "http://www.facebook.com/groups/151280021681743/":http://www.facebook.com/groups/151280021681743/
